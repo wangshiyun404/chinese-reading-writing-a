@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>第11课 · 我喜欢吃饺子</title>
-  <link rel="stylesheet" href="assets/lesson11/classroom.css">
-  <script src="assets/lesson11/classroom.js" defer></script>
+  <link rel="stylesheet" href="assets/lesson11/classroom.css?v=clips1">
+  <script src="assets/lesson11/classroom.js?v=clips1" defer></script>
 </head>
 <body>
   <header class="top">
@@ -48,14 +48,16 @@
           <p>用手比画三步，再给图排序：<strong>放馅儿／合上／拿皮儿</strong>。</p>
           <button data-reveal="wrapOrder" aria-expanded="false">看三步顺序</button>
           <p id="wrapOrder" class="answer" hidden>拿皮儿 → 放馅儿 → 合上。我们在包饺子。</p>
-          <details>
-            <summary>加看 · 我还想吃什么？</summary>
-            <p>先听见“拉面”。下一样是什么？本地片段播到约9秒时暂停，请学生先猜，再听答案。</p>
-            <video id="driveVideo" controls playsinline preload="none" aria-label="硬盘动画拉面和饺子片段" hidden></video>
+          <div class="clip-activity">
+            <h3>我还想吃什么？</h3>
+            <p>听到“拉面”后，约第9秒暂停。先猜下一样，再听答案。</p>
+            <button type="button" class="primary" data-play-clip="driveVideo" aria-controls="driveVideo">播放《我还想吃饺子》</button>
+            <video id="driveVideo" src="media/lesson11/drive-dumplings.mp4" controls playsinline preload="none" aria-label="《我还想吃饺子》20秒片段" hidden></video>
+            <p class="meta" id="driveVideoStatus" role="status" hidden></p>
             <p class="meta" id="driveLinks"><a href="https://www.youtube.com/watch?v=oKeYg0ENWoQ&amp;t=206s" target="_blank" rel="noopener">原频道片段 ↗</a> <a href="https://www.mandarinai.com/zh/video/detail/138510678196490240" target="_blank" rel="noopener">备用播放页 ↗</a> · 03:26–03:46</p>
             <button data-reveal="driveAnswer" aria-expanded="false">揭晓第二样</button>
             <p id="driveAnswer" class="answer" hidden>饺子。他说：“我还想吃饺子。”</p>
-          </details>
+          </div>
         </article>
       </div>
     </section>
@@ -150,14 +152,16 @@
           <p>店员：有＿＿馅儿的，也有＿＿馅儿的。</p>
           <p>顾客：我要一份＿＿。<br>进阶：我还想吃＿＿。</p>
           <p>如果菜单没写清楚，可以问：“里面有什么？”</p>
-          <details>
-            <summary>加看 · 他还点了什么？</summary>
+          <div class="clip-activity">
+            <h3>他还点了什么？</h3>
             <p>听到数量和量词就记下来。米饭有几碗？茶有几壶？</p>
-            <video id="orderVideo" controls playsinline preload="none" aria-label="硬盘动画点餐片段" hidden></video>
+            <button type="button" class="primary" data-play-clip="orderVideo" aria-controls="orderVideo">播放《来一份宫保鸡丁》</button>
+            <video id="orderVideo" src="media/lesson11/drive-order.mp4" controls playsinline preload="none" aria-label="《来一份宫保鸡丁》23秒片段" hidden></video>
+            <p class="meta" id="orderVideoStatus" role="status" hidden></p>
             <p class="meta"><a href="https://www.youtube.com/watch?v=Ru3Vf_Hq25k&amp;t=67s" target="_blank" rel="noopener">《来一份宫保鸡丁》原频道 ↗</a> · 01:07–01:30</p>
             <button data-reveal="orderVideoAnswer" aria-expanded="false">核对听到的菜</button>
             <p id="orderVideoAnswer" class="answer" hidden>两碗米饭，一壶茶。换成自己的点单：“来一份＿＿。”</p>
-          </details>
+          </div>
         </article>
       </div>
     </section>

@@ -66,7 +66,12 @@ video { background: #3c2822; }
 #newsVideo:not([src]) { display: none; }
 .video-options, .pay-options { margin-top: 12px; }
 #newsStatus a { margin-left: 8px; }
-#driveVideo, #orderVideo { margin-block: 12px; }
+.clip-activity {
+  border-top: 1px solid #e9d9c9;
+  margin-top: 20px;
+  padding-top: 17px;
+}
+.clip-activity video { margin-block: 12px; }
 .guide blockquote { background: #fbecdc; border-color: #b88068; }
 a:not(.action):not(.links a) { color: #882f23; text-underline-offset: 3px; }
 @media (max-width: 690px) {

@@ -4,7 +4,7 @@ const byId = id => document.getElementById(id);
 const stages = Array.from(document.querySelectorAll('[data-stage]'));
 const audio = byId('wordAudio');
 const newsVideo = byId('newsVideo');
-const driveVideo = byId('driveVideo');
+const lessonVideos = Array.from(document.querySelectorAll('video'));
 const newsUrl = 'https://vodpub6.v.news.cn/yqfbzx-original/20240210/20240210203c5ea1fb044a40b1b20455c46e8d57_XxjfceC007017_20240210_CBVFN0A001.mp4';
 let currentStage = 0;
 
@@ -71,7 +71,6 @@ function newsFailed() {
 }
 byId('playNews').onclick = () => {
   playExcerpt = true;
-  driveVideo.pause();
   if (!newsVideo.hasAttribute('src') || newsVideo.error) {
     newsVideo.src = newsUrl;
   }
@@ -90,16 +89,38 @@ newsVideo.addEventListener('timeupdate', () => {
   }
 });
 newsVideo.addEventListener('error', newsFailed);
-newsVideo.addEventListener('play', () => driveVideo.pause());
-driveVideo.addEventListener('play', () => newsVideo.pause());
+lessonVideos.forEach(video => {
+  video.addEventListener('play', () => {
+    lessonVideos.forEach(other => {
+      if (other !== video) other.pause();
+    });
+  });
+});
 
-if (location.protocol === 'file:') {
-  driveVideo.src = 'media/lesson11/drive-dumplings.mp4';
-  driveVideo.hidden = false;
-  const orderVideo = byId('orderVideo');
-  orderVideo.src = 'media/lesson11/drive-order.mp4';
-  orderVideo.hidden = false;
-}
+document.querySelectorAll('[data-play-clip]').forEach(button => {
+  const video = byId(button.dataset.playClip);
+  const status = byId(video.id + 'Status');
+  const label = button.textContent;
+  const reportError = () => {
+    status.textContent = '暂时无法播放。可再试一次，或打开下方的原视频。';
+    status.hidden = false;
+  };
+
+  video.addEventListener('error', reportError);
+  button.addEventListener('click', async () => {
+    status.hidden = true;
+    video.hidden = false;
+    video.scrollIntoView({block: 'nearest'});
+    if (video.error) video.load();
+    try {
+      video.currentTime = 0;
+      await video.play();
+      button.textContent = label.replace('播放', '重播');
+    } catch (error) {
+      if (error.name !== 'AbortError') reportError();
+    }
+  });
+});
 
 const sounds = [
   ['dumplings', '饺子', 'jiǎozi · “子”读轻声。'],
