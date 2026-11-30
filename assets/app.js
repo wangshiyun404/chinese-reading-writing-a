@@ -175,6 +175,11 @@
       classroomLink.hidden = l.id !== 'L09';
       if (!classroomLink.hidden) classroomLink.href = '第9课_互动课堂.html?from=' + i;
     }
+    var dumplingClassroomLink = $('l11ClassroomLink');
+    if (dumplingClassroomLink) {
+      dumplingClassroomLink.hidden = l.id !== 'L11';
+      if (!dumplingClassroomLink.hidden) dumplingClassroomLink.href = '第11课_互动课堂.html?from=' + i;
+    }
     return note;
   }
   function go(i) { i = parseInt(i, 10); if (!(i >= 1 && i <= N)) { toast('没有这一页（共 ' + N + ' 页）'); return false; } show(i); return true; }

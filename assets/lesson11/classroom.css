@@ -1,0 +1,81 @@
+@import url("../lesson9/classroom.css");
+
+:root {
+  --ink: #3c2822;
+  --green: #8e3828;
+  --paper: #faf3e7;
+  --border: #cdb5a4;
+}
+.top { background: #4b2b26; }
+.top p { color: #ffdfaa; }
+.top a { border-color: #ba9684; }
+.primary {
+  border-color: var(--green);
+  background: var(--green);
+  color: white;
+}
+.meta { color: #6c5145; }
+.action { background: var(--green); }
+.answer { background: #f7e6d4; color: #5e3024; }
+.panel { border-color: #e9d9c9; }
+.narrow { max-width: 830px; margin-inline: auto; }
+.photo-panel { padding: 0; overflow: hidden; }
+.padding { padding: 16px 20px 20px; }
+.photo {
+  width: 100%;
+  aspect-ratio: 1;
+  background: #f1e2d3 url("kitchen.webp") no-repeat;
+  background-size: 300% 300%;
+}
+.photo-panel .photo { width: min(100%, 405px); margin-inline: auto; }
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.food-card { border: 1px solid #e9d9c9; border-radius: 12px; overflow: hidden; background: white; }
+.food-card p { margin: 0; padding: 10px 12px; font-size: clamp(17px, 2.1vw, 27px); }
+.food-card p strong { color: #8e3828; }
+.food-thumb { aspect-ratio: 1; }
+label { display: inline-flex; align-items: center; gap: 8px; font-weight: 650; }
+select {
+  padding: 8px 9px; font: inherit; background: #fff; color: var(--ink);
+  border: 1px solid var(--border); border-radius: 8px; max-width: 100%;
+}
+.blank { white-space: nowrap; }
+.glyph { font-size: clamp(52px, 7vw, 88px); line-height: 1.2; }
+.price-pair {
+  min-height: 240px; padding: 25px; display: grid; grid-template-columns: 1fr 1fr; align-items: center;
+  text-align: center; background: #f1d6b2; border-radius: 14px; font-size: clamp(22px, 4vw, 46px);
+}
+.package {
+  color: #2a3d33; background: #edf2e8; border: 2px solid #64836f;
+  border-radius: 14px; padding: clamp(16px, 3vw, 32px);
+}
+.package h3 { font-size: clamp(29px, 5vw, 52px); }
+.package dl { margin: 0; font-size: clamp(17px, 2vw, 25px); }
+.package dl > div { padding: 9px 10px; display: grid; grid-template-columns: minmax(100px, .8fr) 1.2fr; gap: 8px; border-top: 1px solid #b3c3b6; }
+.package dl > div.match { background: #f7da92; }
+.package dt { font-weight: 700; }
+.package dd { margin: 0; overflow-wrap: anywhere; }
+.choice-grid { display: grid; gap: 7px; }
+.choice-grid button { text-align: left; }
+#nextLabel { margin-top: 10px; }
+#writeVisual .photo { border-radius: 14px; max-width: 400px; }
+video { background: #3c2822; }
+#newsVideo:not([src]) { display: none; }
+.video-options, .pay-options { margin-top: 12px; }
+#newsStatus a { margin-left: 8px; }
+#driveVideo, #orderVideo { margin-block: 12px; }
+.guide blockquote { background: #fbecdc; border-color: #b88068; }
+a:not(.action):not(.links a) { color: #882f23; text-underline-offset: 3px; }
+@media (max-width: 690px) {
+  .food-grid { grid-template-columns: 1fr; }
+  .food-card { display: grid; grid-template-columns: minmax(86px, 1fr) 1.6fr; align-items: center; }
+  .food-thumb { aspect-ratio: 1; }
+  .photo-panel .photo { max-height: none; }
+}
+@media print {
+  .top, .top p { background: white; color: black; }
+  .guide blockquote { color: black; background: #f7f0e9; }
+}

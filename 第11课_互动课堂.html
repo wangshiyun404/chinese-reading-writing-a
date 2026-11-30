@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第11课 · 我喜欢吃饺子</title>
+  <link rel="stylesheet" href="assets/lesson11/classroom.css">
+  <script src="assets/lesson11/classroom.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div><p>汉语读写 A · 第11课</p><h1>我喜欢吃饺子</h1></div>
+    <div class="links">
+      <a href="第11课_授课提示.html" target="_blank" rel="noopener">授课提示 ↗</a>
+      <a href="index.html#p=344" id="backToDeck">原课件 ↗</a>
+    </div>
+  </header>
+  <nav aria-label="课堂环节">
+    <button data-stage="wrap" type="button" aria-pressed="true">猜图与视频</button>
+    <button data-stage="sound" type="button" aria-pressed="false">听音写词</button>
+    <button data-stage="menu" type="button" aria-pressed="false">读菜单比价格</button>
+    <button data-stage="write" type="button" aria-pressed="false">看图写字</button>
+    <button data-stage="label" type="button" aria-pressed="false">找包装上的日期</button>
+    <button data-stage="order" type="button" aria-pressed="false">点餐和结账</button>
+    <button data-stage="exit" type="button" aria-pressed="false">离堂小条</button>
+  </nav>
+  <main>
+    <section id="wrap" aria-labelledby="wrap-title">
+      <h2 id="wrap-title" tabindex="-1">这一手包的是什么？</h2>
+      <p class="lead">先猜图，再看视频。当你看到“放馅儿”或“把皮儿合上”时，举手示意。</p>
+      <div class="split">
+        <article class="panel photo-panel">
+          <div id="guessPhoto" class="photo" role="img"></div>
+          <div class="padding">
+            <p id="guessPrompt" class="example"></p>
+            <div class="row">
+              <button data-reveal="guessAnswer" aria-expanded="false">揭晓图里的词</button>
+              <button id="nextGuess">下一张图</button>
+            </div>
+            <p id="guessAnswer" class="answer" hidden></p>
+          </div>
+        </article>
+        <article class="panel">
+          <h3>看一看，包饺子</h3>
+          <video id="newsVideo" controls playsinline preload="none" aria-label="新华社包饺子短片"></video>
+          <div class="row video-options"><button id="playNews" class="primary">播放包饺子短片</button></div>
+          <p id="newsStatus" role="status" class="meta">新华社 ·《今年过年吃什么——饺子》00:30–00:50<a href="https://www.news.cn/20240210/203c5ea1fb044a40b1b20455c46e8d57/c.html" target="_blank" rel="noopener">原片 ↗</a></p>
+          <p>用手比画三步，再给图排序：<strong>放馅儿／合上／拿皮儿</strong>。</p>
+          <button data-reveal="wrapOrder" aria-expanded="false">看三步顺序</button>
+          <p id="wrapOrder" class="answer" hidden>拿皮儿 → 放馅儿 → 合上。我们在包饺子。</p>
+          <details>
+            <summary>加看 · 我还想吃什么？</summary>
+            <p>先听见“拉面”。下一样是什么？本地片段播到约9秒时暂停，请学生先猜，再听答案。</p>
+            <video id="driveVideo" controls playsinline preload="none" aria-label="硬盘动画拉面和饺子片段" hidden></video>
+            <p class="meta" id="driveLinks"><a href="https://www.youtube.com/watch?v=oKeYg0ENWoQ&amp;t=206s" target="_blank" rel="noopener">原频道片段 ↗</a> <a href="https://www.mandarinai.com/zh/video/detail/138510678196490240" target="_blank" rel="noopener">备用播放页 ↗</a> · 03:26–03:46</p>
+            <button data-reveal="driveAnswer" aria-expanded="false">揭晓第二样</button>
+            <p id="driveAnswer" class="answer" hidden>饺子。他说：“我还想吃饺子。”</p>
+          </details>
+        </article>
+      </div>
+    </section>
+    <section id="sound" aria-labelledby="sound-title" hidden>
+      <h2 id="sound-title" tabindex="-1">听出最后一个音，写下词</h2>
+      <p class="lead">听两遍，把词写在纸上。和同桌说说哪里读轻声，哪里有儿化。</p>
+      <article class="panel center narrow">
+        <p id="soundProgress" class="meta"></p>
+        <div class="row center">
+          <button id="playSound" class="primary">播放读音</button>
+          <button data-reveal="soundAnswer" aria-expanded="false">揭晓本题</button>
+        </div>
+        <audio id="wordAudio" preload="none"></audio>
+        <p id="soundStatus" role="status" class="meta"></p>
+        <div id="soundAnswer" hidden><p class="example" id="soundWord"></p><p id="soundNote"></p></div>
+        <div class="row center"><button id="prevSound">上一词</button><button id="nextSound">下一词</button></div>
+      </article>
+      <article class="panel follow">
+        <p class="example">你喜欢吃什么馅儿的饺子？</p>
+        <p>每人问一次，写下同桌的回答：他／她喜欢吃＿＿馅儿的饺子。</p>
+      </article>
+    </section>
+    <section id="menu" aria-labelledby="menu-title" hidden>
+      <h2 id="menu-title" tabindex="-1">哪种饺子更贵？</h2>
+      <p class="lead">从菜单选两样。先用手指出价格，再用“比”把这句话说完整。</p>
+      <div id="menuCards" class="food-grid"></div>
+      <p class="meta">菜单图片和价格仅用于课堂练习。看菜名确认馅料。</p>
+      <article class="panel">
+        <div class="row compare">
+          <label for="compareA">A <select id="compareA"></select></label>
+          <b>比</b>
+          <label for="compareB">B <select id="compareB"></select></label>
+          <span class="blank">＿＿＿＿。</span>
+          <button data-reveal="compareAnswer" aria-expanded="false">核对句子</button>
+        </div>
+        <p id="compareAnswer" class="answer" hidden></p>
+        <p>接龙：第一个同学说“我喜欢吃……”，第二个同学换成“我今天想吃……”。交换角色再来一次。</p>
+      </article>
+    </section>
+    <section id="write" aria-labelledby="write-title" hidden>
+      <h2 id="write-title" tabindex="-1">看线索，写一个字</h2>
+      <p class="lead">独立写，和同桌互看，揭晓后把写错的地方改一次。</p>
+      <div class="split">
+        <div id="writeVisual"></div>
+        <article class="panel">
+          <p id="writeProgress" class="meta"></p>
+          <p id="writePrompt" class="example"></p>
+          <div class="row">
+            <button data-reveal="writeClue" aria-expanded="false">给一点儿提示</button>
+            <button data-reveal="writeAnswer" aria-expanded="false">揭晓字形</button>
+          </div>
+          <p id="writeClue" hidden></p>
+          <div id="writeAnswer" class="answer" hidden><strong id="writeWord" class="glyph"></strong><p id="writeNote"></p></div>
+          <div class="row"><button id="prevWrite">上一题</button><button id="nextWrite">下一题</button></div>
+        </article>
+      </div>
+    </section>
+    <section id="label" aria-labelledby="label-title" hidden>
+      <h2 id="label-title" tabindex="-1">包装上，哪个词最有用？</h2>
+      <p class="lead">两人各找一个信息。从包装上圈出你找到的词和数字，再告诉同桌。</p>
+      <div class="split">
+        <div class="package" aria-label="模拟食品包装">
+          <p class="meta">课堂模拟包装</p><h3>冷冻饺子</h3>
+          <dl id="packageFields"></dl>
+        </div>
+        <article class="panel">
+          <p id="labelQuestion" class="example"></p>
+          <div id="labelChoices" class="choice-grid"></div>
+          <p id="labelFeedback" role="status" class="answer" hidden></p>
+          <button id="nextLabel">换一道包装题</button>
+        </article>
+      </div>
+    </section>
+    <section id="order" aria-labelledby="order-title" hidden>
+      <h2 id="order-title" tabindex="-1">你来点菜，我来写单</h2>
+      <p class="lead">顾客各点一样，店员先听写两份点菜单。互换角色，再换一种结账方式。</p>
+      <div class="split">
+        <article class="panel">
+          <h3>两位顾客怎么选？</h3>
+          <div class="row pair"><label for="orderA">顾客 A <select id="orderA"></select></label><label for="orderB">顾客 B <select id="orderB"></select></label></div>
+          <div class="row pay-options" aria-label="结账方式">
+            <button type="button" data-pay="host" aria-pressed="true">A 请客</button>
+            <button type="button" data-pay="split" aria-pressed="false">AA，各付自己的</button>
+          </div>
+          <p id="payPrompt"></p>
+          <button data-reveal="orderAnswer" aria-expanded="false">核对这张点菜单</button>
+          <div id="orderAnswer" class="answer" hidden></div>
+        </article>
+        <article class="panel">
+          <h3>餐桌上可以这样说</h3>
+          <p class="example">请问，有什么馅儿的？</p>
+          <p>店员：有＿＿馅儿的，也有＿＿馅儿的。</p>
+          <p>顾客：我要一份＿＿。<br>进阶：我还想吃＿＿。</p>
+          <p>如果菜单没写清楚，可以问：“里面有什么？”</p>
+          <details>
+            <summary>加看 · 他还点了什么？</summary>
+            <p>听到数量和量词就记下来。米饭有几碗？茶有几壶？</p>
+            <video id="orderVideo" controls playsinline preload="none" aria-label="硬盘动画点餐片段" hidden></video>
+            <p class="meta"><a href="https://www.youtube.com/watch?v=Ru3Vf_Hq25k&amp;t=67s" target="_blank" rel="noopener">《来一份宫保鸡丁》原频道 ↗</a> · 01:07–01:30</p>
+            <button data-reveal="orderVideoAnswer" aria-expanded="false">核对听到的菜</button>
+            <p id="orderVideoAnswer" class="answer" hidden>两碗米饭，一壶茶。换成自己的点单：“来一份＿＿。”</p>
+          </details>
+        </article>
+      </div>
+    </section>
+    <section id="exit" aria-labelledby="exit-title" hidden>
+      <h2 id="exit-title" tabindex="-1">下课前，写两句自己的话</h2>
+      <div class="split">
+        <article class="panel"><h3>写自己的口味</h3><p class="example">我喜欢吃＿＿。</p><p>愿意的话，说一道你在土库曼斯坦常吃的食物。先请同桌猜，再介绍名字和味道。</p></article>
+        <article class="panel"><h3>比较两样食物</h3><p class="example">＿＿比＿＿贵／便宜。</p><p>从菜单选两样。写完把两句读给同桌听，请对方检查语序。</p></article>
+      </div>
+      <article class="panel follow">
+        <button data-reveal="exitModel" aria-expanded="false">看示范</button>
+        <div id="exitModel" class="answer" hidden><p>我喜欢吃羊肉馅儿的饺子。</p><p>牛肉馅儿的饺子比羊肉馅儿的饺子便宜。</p></div>
+      </article>
+    </section>
+  </main>
+  <footer class="stage-controls">
+    <button id="prevStage">← 上一环节</button>
+    <span id="stageProgress" aria-live="polite"></span>
+    <button id="nextStage" class="primary">下一环节 →</button>
+  </footer>
+</body>
+</html>
