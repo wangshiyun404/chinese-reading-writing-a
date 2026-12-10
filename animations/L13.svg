@@ -2792,6 +2792,14 @@
         <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="28409" y="4724"><tspan font-family="楷体" font-size="2540px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="2540" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">饣</tspan></tspan></tspan></text>
        </g>
       </g>
+      <g id="p436-ju-top">
+       <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="17330" y="5100"><tspan font-family="楷体" font-size="2540px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="2540" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">兴</tspan></tspan></tspan></text>
+      </g>
+      <g id="p436-ju-bottom" aria-label="两横一竖" fill="rgb(0,0,0)">
+       <path d="M9750 11100h1510v190H9750z"/>
+       <path d="M9460 11745h2090v190H9460z"/>
+       <path d="M10410 10950h190v1810h-190z"/>
+      </g>
      </g>
     </g>
    </g>
