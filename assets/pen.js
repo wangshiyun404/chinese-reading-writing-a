@@ -8,7 +8,7 @@
   canvas.id = 'penCanvas';
   canvas.setAttribute('aria-label', '课件圈画层，开启画笔后可用鼠标或触屏书写');
   stage.appendChild(canvas);
-  var ctx = canvas.getContext('2d'), pages = {}, current = deck.page();
+  var ctx = canvas.getContext('2d'), pages = {}, current = deck.displayPage ? deck.displayPage() : deck.page();
   var active = false, tool = 'draw', color = '#e53835', width = 5;
   var pending = null, pointer = null, scheduled = 0;
   function sheet() { return pages[current] || (pages[current] = { actions: [], redo: [] }); }
