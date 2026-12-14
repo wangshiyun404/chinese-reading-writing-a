@@ -546,6 +546,180 @@
     </anim:seq>
    </anim:par>
   </defs>
+  <defs ooo:slide="id34" id="id34-animations" class="Animations">
+   <anim:par smil:dur="indefinite" smil:restart="never" presentation:node-type="timing-root">
+    <anim:seq smil:dur="indefinite" presentation:node-type="main-sequence">
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-1-pinyin" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-1-meaning" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-1-example" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-2-pinyin" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-2-meaning" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-2-example" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-3-pinyin" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-3-meaning" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-3-example" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-4-pinyin" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-4-meaning" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-4-example" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-5-pinyin" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-5-meaning" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-5-example" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-6-pinyin" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-6-meaning" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-6-example" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-7-pinyin" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-7-meaning" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-7-example" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-8-pinyin" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-8-meaning" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-appear">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="p446-8-example" smil:attributeName="visibility" smil:to="visible"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+    </anim:seq>
+   </anim:par>
+  </defs>
  </defs>
  <defs>
   <font id="EmbeddedFont_1" horiz-adv-x="2048">
@@ -3360,7 +3534,68 @@
     <g id="id34" class="Slide" clip-path="url(#presentation_clip_path)">
      <g ooo:name="page34" class="Page">
       <g class="com.sun.star.drawing.CustomShape">
-       <g id="id204"><rect class="BoundingBox" x="1400" y="800" width="31000" height="17700" fill="none" stroke="none"/><text x="2500" y="2700" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="1100" fill="#111" stroke="none">1. 比如</text><text x="11100" y="2700" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">bǐrú</text><text x="19000" y="2700" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">= 例如 lìrú</text><text x="2500" y="4800" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="1100" fill="#111" stroke="none">2. 为了……</text><text x="11100" y="4800" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">wèile</text><text x="19000" y="4800" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none"/><text x="2500" y="6900" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="1100" fill="#111" stroke="none">3. 见面</text><text x="11100" y="6900" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">jiànmiàn</text><text x="19000" y="6900" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">meet  跟／和……见面</text><text x="2500" y="9000" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="1100" fill="#111" stroke="none">4. 教</text><text x="11100" y="9000" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">jiāo</text><text x="19000" y="9000" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">teach</text><text x="2500" y="11100" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="1100" fill="#111" stroke="none">5. 办法</text><text x="11100" y="11100" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">bànfǎ</text><text x="19000" y="11100" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">way, method</text><text x="2500" y="13200" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="1100" fill="#111" stroke="none">6. 放假</text><text x="11100" y="13200" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">fàngjià</text><text x="19000" y="13200" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">放3天假</text><text x="2500" y="15300" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="1100" fill="#111" stroke="none">7. 特别</text><text x="11100" y="15300" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">tèbié</text><text x="19000" y="15300" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none"/><text x="2500" y="17400" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="1100" fill="#111" stroke="none">8. 普通</text><text x="11100" y="17400" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">pǔtōng</text><text x="19000" y="17400" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="900" fill="#111" stroke="none">normal</text></g>
+       <g id="id204">
+        <rect class="BoundingBox" x="1000" y="740" width="31867" height="17600" fill="none" stroke="none"/>
+        <rect x="1000" y="740" width="31867" height="17600" rx="215" fill="#ffffff" opacity=".82" stroke="none"/>
+        <rect x="1000" y="740" width="31867" height="1540" rx="195" fill="#deeee9" stroke="none"/>
+        <text x="2540" y="1780" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="785" font-weight="600" text-anchor="start" stroke="none" fill="#23584b">词语</text>
+        <text x="7280" y="1780" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="785" font-weight="600" text-anchor="start" stroke="none" fill="#23584b">拼音</text>
+        <text x="12300" y="1780" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="785" font-weight="600" text-anchor="start" stroke="none" fill="#23584b">释义</text>
+        <text x="20150" y="1780" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="785" font-weight="600" text-anchor="start" stroke="none" fill="#23584b">例句</text>
+        <path d="M6660 1150l0 720" fill="none" stroke="#c2d6d2" stroke-width="19"/>
+        <path d="M6660 2480l0 15580" fill="none" stroke="#c2d6d2" stroke-width="19"/>
+        <path d="M11480 1150l0 720" fill="none" stroke="#c2d6d2" stroke-width="19"/>
+        <path d="M11480 2480l0 15580" fill="none" stroke="#c2d6d2" stroke-width="19"/>
+        <path d="M19330 1150l0 720" fill="none" stroke="#c2d6d2" stroke-width="19"/>
+        <path d="M19330 2480l0 15580" fill="none" stroke="#c2d6d2" stroke-width="19"/>
+        <text x="1780" y="3530" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="665" font-weight="500" text-anchor="middle" stroke="none" fill="#497769">1</text>
+        <text x="2540" y="3587" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="922" font-weight="600" text-anchor="start" stroke="none" fill="#101b21" data-word="1">比如</text>
+        <path d="M1350 4280l31167 0" fill="none" stroke="#c2d6d2" stroke-width="19"/>
+        <text x="1780" y="5530" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="665" font-weight="500" text-anchor="middle" stroke="none" fill="#497769">2</text>
+        <text x="2540" y="5587" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="922" font-weight="600" text-anchor="start" stroke="none" fill="#101b21" data-word="2">为了……</text>
+        <path d="M1350 6280l31167 0" fill="none" stroke="#c2d6d2" stroke-width="19"/>
+        <text x="1780" y="7530" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="665" font-weight="500" text-anchor="middle" stroke="none" fill="#497769">3</text>
+        <text x="2540" y="7587" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="922" font-weight="600" text-anchor="start" stroke="none" fill="#101b21" data-word="3">见面</text>
+        <path d="M1350 8280l31167 0" fill="none" stroke="#c2d6d2" stroke-width="19"/>
+        <text x="1780" y="9530" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="665" font-weight="500" text-anchor="middle" stroke="none" fill="#497769">4</text>
+        <text x="2540" y="9587" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="922" font-weight="600" text-anchor="start" stroke="none" fill="#101b21" data-word="4">教</text>
+        <path d="M1350 10280l31167 0" fill="none" stroke="#c2d6d2" stroke-width="19"/>
+        <text x="1780" y="11530" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="665" font-weight="500" text-anchor="middle" stroke="none" fill="#497769">5</text>
+        <text x="2540" y="11587" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="922" font-weight="600" text-anchor="start" stroke="none" fill="#101b21" data-word="5">办法</text>
+        <path d="M1350 12280l31167 0" fill="none" stroke="#c2d6d2" stroke-width="19"/>
+        <text x="1780" y="13530" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="665" font-weight="500" text-anchor="middle" stroke="none" fill="#497769">6</text>
+        <text x="2540" y="13587" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="922" font-weight="600" text-anchor="start" stroke="none" fill="#101b21" data-word="6">放假</text>
+        <path d="M1350 14280l31167 0" fill="none" stroke="#c2d6d2" stroke-width="19"/>
+        <text x="1780" y="15530" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="665" font-weight="500" text-anchor="middle" stroke="none" fill="#497769">7</text>
+        <text x="2540" y="15587" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="922" font-weight="600" text-anchor="start" stroke="none" fill="#101b21" data-word="7">特别</text>
+        <path d="M1350 16280l31167 0" fill="none" stroke="#c2d6d2" stroke-width="19"/>
+        <text x="1780" y="17530" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="665" font-weight="500" text-anchor="middle" stroke="none" fill="#497769">8</text>
+        <text x="2540" y="17587" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="922" font-weight="600" text-anchor="start" stroke="none" fill="#101b21" data-word="8">普通</text>
+       </g>
+       <g id="p446-1-pinyin" data-stage="pinyin" data-word-index="1"><text x="7280" y="3552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="875" font-weight="500" text-anchor="start" stroke="none" fill="#136552">bǐrú</text></g>
+       <g id="p446-1-meaning" data-stage="meaning" data-word-index="1"><text x="12300" y="3190" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="680" font-weight="400" text-anchor="start" stroke="none" fill="#152327">例如（lìrú）</text><text x="12300" y="3914" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="567" font-weight="400" text-anchor="start" stroke="none" fill="#425c6a">for example</text></g>
+       <g id="p446-1-example" data-stage="example" data-word-index="1"><text x="20150" y="3552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="790" font-weight="400" text-anchor="start" stroke="none" fill="#152327">我爱吃水果，<tspan font-weight="600" fill="#c93a29">比如</tspan>苹果和西瓜。</text></g>
+       <g id="p446-2-pinyin" data-stage="pinyin" data-word-index="2"><text x="7280" y="5552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="875" font-weight="500" text-anchor="start" stroke="none" fill="#136552">wèile</text></g>
+       <g id="p446-2-meaning" data-stage="meaning" data-word-index="2"><text x="12300" y="5190" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="680" font-weight="400" text-anchor="start" stroke="none" fill="#152327">表示目的</text><text x="12300" y="5914" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="567" font-weight="400" text-anchor="start" stroke="none" fill="#425c6a">in order to</text></g>
+       <g id="p446-2-example" data-stage="example" data-word-index="2"><text x="20150" y="5552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="790" font-weight="400" text-anchor="start" stroke="none" fill="#152327"><tspan font-weight="600" fill="#c93a29">为了</tspan>学好汉语，我每天读课文。</text></g>
+       <g id="p446-3-pinyin" data-stage="pinyin" data-word-index="3"><text x="7280" y="7552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="875" font-weight="500" text-anchor="start" stroke="none" fill="#136552">jiànmiàn</text></g>
+       <g id="p446-3-meaning" data-stage="meaning" data-word-index="3"><text x="12300" y="7190" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="680" font-weight="400" text-anchor="start" stroke="none" fill="#152327">跟／和……见面</text><text x="12300" y="7914" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="567" font-weight="400" text-anchor="start" stroke="none" fill="#425c6a">to meet in person</text></g>
+       <g id="p446-3-example" data-stage="example" data-word-index="3"><text x="20150" y="7552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="790" font-weight="400" text-anchor="start" stroke="none" fill="#152327">明天我跟朋友在图书馆<tspan font-weight="600" fill="#c93a29">见面</tspan>。</text></g>
+       <g id="p446-4-pinyin" data-stage="pinyin" data-word-index="4"><text x="7280" y="9552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="875" font-weight="500" text-anchor="start" stroke="none" fill="#136552">jiāo</text></g>
+       <g id="p446-4-meaning" data-stage="meaning" data-word-index="4"><text x="12300" y="9190" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="680" font-weight="400" text-anchor="start" stroke="none" fill="#152327">让别人学会</text><text x="12300" y="9914" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="567" font-weight="400" text-anchor="start" stroke="none" fill="#425c6a">to teach</text></g>
+       <g id="p446-4-example" data-stage="example" data-word-index="4"><text x="20150" y="9552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="790" font-weight="400" text-anchor="start" stroke="none" fill="#152327">你能<tspan font-weight="600" fill="#c93a29">教</tspan>我写这个字吗？</text></g>
+       <g id="p446-5-pinyin" data-stage="pinyin" data-word-index="5"><text x="7280" y="11552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="875" font-weight="500" text-anchor="start" stroke="none" fill="#136552">bànfǎ</text></g>
+       <g id="p446-5-meaning" data-stage="meaning" data-word-index="5"><text x="12300" y="11190" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="680" font-weight="400" text-anchor="start" stroke="none" fill="#152327">解决问题的方法</text><text x="12300" y="11914" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="567" font-weight="400" text-anchor="start" stroke="none" fill="#425c6a">a way, a method</text></g>
+       <g id="p446-5-example" data-stage="example" data-word-index="5"><text x="20150" y="11552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="790" font-weight="400" text-anchor="start" stroke="none" fill="#152327">你有什么好<tspan font-weight="600" fill="#c93a29">办法</tspan>吗？</text></g>
+       <g id="p446-6-pinyin" data-stage="pinyin" data-word-index="6"><text x="7280" y="13552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="875" font-weight="500" text-anchor="start" stroke="none" fill="#136552">fàngjià</text></g>
+       <g id="p446-6-meaning" data-stage="meaning" data-word-index="6"><text x="12300" y="13190" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="680" font-weight="400" text-anchor="start" stroke="none" fill="#152327">学校或单位安排休息</text><text x="12300" y="13914" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="567" font-weight="400" text-anchor="start" stroke="none" fill="#425c6a">to have time off</text></g>
+       <g id="p446-6-example" data-stage="example" data-word-index="6"><text x="20150" y="13552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="790" font-weight="400" text-anchor="start" stroke="none" fill="#152327">下周学校<tspan font-weight="600" fill="#c93a29">放</tspan>三天<tspan font-weight="600" fill="#c93a29">假</tspan>。</text></g>
+       <g id="p446-7-pinyin" data-stage="pinyin" data-word-index="7"><text x="7280" y="15552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="875" font-weight="500" text-anchor="start" stroke="none" fill="#136552">tèbié</text></g>
+       <g id="p446-7-meaning" data-stage="meaning" data-word-index="7"><text x="12300" y="15190" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="680" font-weight="400" text-anchor="start" stroke="none" fill="#152327">非常／不一般</text><text x="12300" y="15914" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="567" font-weight="400" text-anchor="start" stroke="none" fill="#425c6a">very / special</text></g>
+       <g id="p446-7-example" data-stage="example" data-word-index="7"><text x="20150" y="15552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="790" font-weight="400" text-anchor="start" stroke="none" fill="#152327">我<tspan font-weight="600" fill="#c93a29">特别</tspan>喜欢吃饺子。</text></g>
+       <g id="p446-8-pinyin" data-stage="pinyin" data-word-index="8"><text x="7280" y="17552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="875" font-weight="500" text-anchor="start" stroke="none" fill="#136552">pǔtōng</text></g>
+       <g id="p446-8-meaning" data-stage="meaning" data-word-index="8"><text x="12300" y="17190" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="680" font-weight="400" text-anchor="start" stroke="none" fill="#152327">平常，不特别</text><text x="12300" y="17914" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="567" font-weight="400" text-anchor="start" stroke="none" fill="#425c6a">ordinary</text></g>
+       <g id="p446-8-example" data-stage="example" data-word-index="8"><text x="20150" y="17552" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="790" font-weight="400" text-anchor="start" stroke="none" fill="#152327">这是一支很<tspan font-weight="600" fill="#c93a29">普通</tspan>的笔。</text></g>
       </g>
      </g>
     </g>
@@ -19992,7 +20227,7 @@ return ( nCurTime - this.nStartTime );
 'use strict';var lesson='L13',initialized=false,lastState='',restoring=false;
 function post(type,payload){window.parent.postMessage(Object.assign({type:type,lesson:lesson},payload||{}),'*');}
 function effectTotal(){
-  if(nCurSlide===31||nCurSlide===32){
+  if(nCurSlide===31||nCurSlide===32||nCurSlide===33){
     var seq=document.getElementById('id'+(nCurSlide+1)+'-animations').getElementsByTagName('anim:seq')[0];
     return seq.children.length;
   }
