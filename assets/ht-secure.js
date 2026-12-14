@@ -46,6 +46,11 @@
   var origNames = C.students.map(function (s) { return s.name; });
   function applyNames(list) {
     var m = {}; (list || []).forEach(function (s) { m[s.id] = s.name; });
+    // Only this encrypted roster has a transcription error in the second character.
+    // Apply the correction before rendering, without publishing either name.
+    if (BLOBS.items.roster.iv === 'pBCb42FBrzapSUox' && m.s14 && m.s14.length === 2) {
+      m.s14 = m.s14.charAt(0) + m.s14.charAt(0);
+    }
     C.students.forEach(function (s, i) { s.name = list ? (m[s.id] || origNames[i]) : origNames[i]; });
     window.dispatchEvent(new Event('ht:roster-change'));
   }
