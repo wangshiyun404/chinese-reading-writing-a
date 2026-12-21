@@ -183,6 +183,8 @@
       classroomLink.hidden = l.id !== 'L09';
       if (!classroomLink.hidden) classroomLink.href = '第9课_互动课堂.html?from=' + i;
     }
+    var writingLink = $('l14WritingLink');
+    if (writingLink) writingLink.hidden = !s.writingSteps;
     var dumplingClassroomLink = $('l11ClassroomLink');
     if (dumplingClassroomLink) {
       dumplingClassroomLink.hidden = l.id !== 'L11';
