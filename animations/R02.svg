@@ -11,7 +11,7 @@
  <defs>
   <g id="ooo:meta_slides" ooo:number-of-slides="8" ooo:start-slide-number="0">
    <g id="ooo:meta_dummy_slide" ooo:slide="dummy-slide" ooo:master="dummy-master-page" ooo:background-visibility="hidden" ooo:master-objects-visibility="hidden" ooo:has-transition="false"/>
-   <g id="ooo:meta_slide_0" ooo:slide="id1" ooo:master="id9" ooo:display-name="Slide 1" ooo:page-number-visibility="visible" ooo:date-time-visibility="hidden" ooo:footer-field="ooo:text_field_0" ooo:has-transition="true"/>
+   <g id="ooo:meta_slide_0" ooo:slide="id1" ooo:master="id9" ooo:display-name="Slide 1" ooo:page-number-visibility="visible" ooo:date-time-visibility="hidden" ooo:footer-visibility="hidden" ooo:has-transition="true"/>
    <g id="ooo:meta_slide_1" ooo:slide="id2" ooo:master="id9" ooo:display-name="Slide 2" ooo:date-time-visibility="hidden" ooo:footer-visibility="hidden" ooo:has-transition="true"/>
    <g id="ooo:meta_slide_2" ooo:slide="id3" ooo:master="id9" ooo:display-name="Slide 3" ooo:date-time-visibility="hidden" ooo:footer-visibility="hidden" ooo:has-transition="true"/>
    <g id="ooo:meta_slide_3" ooo:slide="id4" ooo:master="id9" ooo:display-name="Slide 4" ooo:date-time-visibility="hidden" ooo:footer-visibility="hidden" ooo:has-transition="true"/>
@@ -19,8 +19,6 @@
    <g id="ooo:meta_slide_5" ooo:slide="id6" ooo:master="id9" ooo:display-name="Slide 6" ooo:date-time-visibility="hidden" ooo:footer-visibility="hidden" ooo:has-transition="true"/>
    <g id="ooo:meta_slide_6" ooo:slide="id7" ooo:master="id9" ooo:display-name="Slide 7" ooo:date-time-visibility="hidden" ooo:footer-visibility="hidden" ooo:has-transition="true"/>
    <g id="ooo:meta_slide_7" ooo:slide="id8" ooo:master="id9" ooo:display-name="Slide 8" ooo:date-time-visibility="hidden" ooo:footer-visibility="hidden" ooo:has-transition="true"/>
-   <g id="ooo:text_field_0" class="FooterField">盒子一
-   </g>
   </g>
  </defs>
  <defs id="presentation-animations">
