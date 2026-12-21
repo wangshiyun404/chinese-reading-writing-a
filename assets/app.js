@@ -8,6 +8,42 @@
   var D = window.DECK;
   if (!D || !D.slides || !D.slides.length) return;   // the html shows the "files incomplete" notice
   var N = D.count, S = D.slides, L = D.lessons;
+  // rw-page-codes-v1
+  // Numeric IDs remain stable for bookmarks and media. A lesson may override the reading order.
+  var lastPage = D.lastPage || N, order = [], rank = [], codeIds = Object.create(null);
+  var lessonPages = L.map(function (l) {
+    var ids = l.pages, i;
+    if (!ids) {
+      ids = [];
+      for (i = l.start; i <= l.end; i++) ids.push(i);
+    }
+    ids.forEach(function (id) {
+      rank[id] = order.length;
+      order.push(id);
+      if (S[id - 1].pageCode) codeIds[S[id - 1].pageCode.toUpperCase()] = id;
+    });
+    return ids;
+  });
+  function pageCode(id) {
+    var slide = S[id - 1];
+    return slide && slide.pageCode || id;
+  }
+  function pageId(value) {
+    var key = String(value).trim().toUpperCase();
+    var id = /^\d+$/.test(key) ? +key : codeIds[key];
+    return id >= 1 && id <= N ? id : 0;
+  }
+  function adjacent(id, delta) { return order[rank[id] + delta] || 0; }
+  function distance(a, b) { return Math.abs(rank[a] - rank[b]); }
+  function sourceLabel(s) {
+    if (s.bookPage) return '教材第 ' + s.bookPage + ' 页';
+    if (s.customType) return '新增课堂热身';
+    return '原PPT第 ' + (s.originalSourcePage || s.sourcePage) + ' 页';
+  }
+  function hashPage() {
+    var m = /(?:^|&)p=([^&]+)/.exec(location.hash.slice(1));
+    return m ? pageId(m[1]) : 0;
+  }
   var KEY = 'sie1671a-rw-deck-2026-v1';
   var RATES = [1, 0.85, 0.7];
 
@@ -28,7 +64,7 @@
   var au = $('au'), seek = $('seek'), bar = $('bar'), blank = $('blank');
   var lyricsPage = false;
   var lyrics = window.RW421Lyrics;
-  function displayPage() { return lyricsPage ? '421A' : cur; }
+  function displayPage() { return lyricsPage ? '421A' : pageCode(cur); }
   function lyricsHash() { return /(?:^|&)view=lyrics(?:&|$)/.test(location.hash.slice(1)); }
   var cur = 0;            // current slide, 1-based
   var curRec = 0;         // recording loaded in the <audio> element
@@ -79,7 +115,7 @@
     if (i < 1 || i > N || cache[i]) return;
     var im = new Image(); im.src = srcOf(i); cache[i] = im;
     var keys = Object.keys(cache);
-    if (keys.length > 12) keys.forEach(function (k) { if (Math.abs(k - cur) > 4) delete cache[k]; });
+    if (keys.length > 12) keys.forEach(function (k) { if (distance(k, cur) > 4) delete cache[k]; });
   }
   // An image failed: is it the file, or a browser that cannot show WebP at all?
   function webpTest(cb) {
@@ -95,7 +131,7 @@
       if (token !== loadToken) return;
       img.removeAttribute('src');
       webpTest(function (ok) {
-        if (ok) toast('第 ' + i + ' 页的图片没有找到（slides/' + pad3(i) + '.webp）。请确认整个文件夹放在一起。', 5000);
+        if (ok) toast('第 ' + pageCode(i) + ' 页的图片没有找到（' + srcOf(i).split('?')[0] + '）。请确认整个文件夹放在一起。', 5000);
         else if (!$('oldBrowser')) {
           var p = el('p', 'fatal', '这个浏览器太旧，显示不了课件画面。请用 Chrome 或新版 Edge 浏览器打开“打开课件.html”。');
           p.id = 'oldBrowser'; stage.appendChild(p);
@@ -114,7 +150,7 @@
     (s.k || []).forEach(function (k) {
       var b = el('button', 'hot'); rect(b, k.r);
       var t = S[k.to - 1], l = L[t.l];
-      b.title = '跳到第 ' + k.to + ' 页（' + lessonName(l) + (t.t === '封面' ? '' : ' · ' + t.t) + '）';
+      b.title = '跳到第 ' + pageCode(k.to) + ' 页（' + lessonName(l) + (t.t === '封面' ? '' : ' · ' + t.t) + '）';
       b.setAttribute('aria-label', b.title);
       b.onclick = function () { go(k.to); };
       overlay.appendChild(b);
@@ -142,7 +178,7 @@
     setImage(i);
     if (lyricsPage) window.RWPlayer.showSupplement(i, lyrics.render);
     else if (window.RWPlayer) window.RWPlayer.show(i);
-    preload(i + 1); preload(i - 1);
+    preload(adjacent(i, 1)); preload(adjacent(i, -1));
     // Landing on a page of another recording, or in another lesson, stops what is playing.
     // Paging straight back within a few seconds (a clicker that fired twice) picks it up again.
     var leaves = curRec && ((target && target !== curRec) || recLesson[curRec] !== s.l);
@@ -160,19 +196,19 @@
     $('whereLesson').textContent = l.title;
     $('whereTitle').textContent = lyricsPage ? lyrics.title : s.t;
     $('btnPrev').disabled = $('edgePrev').disabled = i === 1;
-    $('btnNext').disabled = $('edgeNext').disabled = i === N;
-    $('notesPage').textContent = lessonName(l) + (lyricsPage ? ' · 歌词补充页' : s.customType ? ' · 新增课堂热身' : ' · 原PPT第 ' + s.sourcePage + ' 页');
+    $('btnNext').disabled = $('edgeNext').disabled = i === lastPage;
+    $('notesPage').textContent = lessonName(l) + (lyricsPage ? ' · 歌词补充页' : ' · ' + sourceLabel(s));
     var nb = $('notesBody'); nb.textContent = lyricsPage ? '中文课堂译写，配有五段拼音与释义。合唱唱词可在视频字幕中查看。' : s.n || '（本页没有备注）'; nb.className = s.n ? '' : 'empty'; nb.scrollTop = 0;
     if (!$('notes').hidden) layout();
-    document.title = (l.n ? '第' + l.n + '课 ' : '') + (lyricsPage ? lyrics.title : s.t) + ' · ' + displayPage() + '/' + N + ' · 汉语读写 A 教学工作台';
+    document.title = (l.n ? '第' + l.n + '课 ' : '') + (lyricsPage ? lyrics.title : s.t) + ' · ' + displayPage() + '/' + lastPage + ' · 汉语读写 A 教学工作台';
     updateAudio();
     markCurrent();
     // a jump can be undone with Backspace until the next ordinary page turn; after that Backspace is "previous page"
     if (i !== from && backTo) hideToast();   // an earlier "press Backspace to return" hint is stale now
-    if (from >= 1 && Math.abs(i - from) > 1) backTo = from; else if (i !== from) backTo = 0;
+    if (from >= 1 && distance(i, from) > 1) backTo = from; else if (i !== from) backTo = 0;
     if (!quiet) {
       store('page', i);
-      try { history.replaceState(null, '', '#p=' + i + (lyricsPage ? '&view=lyrics' : '')); } catch (e) { /* file:// in some browsers */ }
+      try { history.replaceState(null, '', '#p=' + pageCode(i) + (lyricsPage ? '&view=lyrics' : '')); } catch (e) { /* file:// in some browsers */ }
     }
     if (note) toast(note, 2600);
     if (window.HTTeaching && window.HTTeaching.pageChanged) window.HTTeaching.pageChanged(i); if (window.RWCountry) window.RWCountry.show(i);
@@ -184,7 +220,10 @@
       if (!classroomLink.hidden) classroomLink.href = '第9课_互动课堂.html?from=' + i;
     }
     var writingLink = $('l14WritingLink');
-    if (writingLink) writingLink.hidden = !s.writingSteps;
+    if (writingLink) {
+      writingLink.hidden = !s.writingSteps;
+      writingLink.href = s.bookPage && s.writingSteps ? 'assets/lesson15-writing.pdf' : 'assets/lesson14-writing.pdf';
+    }
     var dumplingClassroomLink = $('l11ClassroomLink');
     if (dumplingClassroomLink) {
       dumplingClassroomLink.hidden = l.id !== 'L11';
@@ -194,7 +233,7 @@
   }
   function go(i) {
     if (lyrics && /^421a$/i.test(String(i).trim())) { show(421, false, true); return true; }
-    i = parseInt(i, 10);
+    i = pageId(i);
     if (!(i >= 1 && i <= N)) { toast('没有这一页（共 ' + N + ' 页）'); return false; }
     show(i); return true;
   }
@@ -202,22 +241,22 @@
     if (lyricsPage) { show(422); return; }
     if (lyrics && cur === 421) { show(421, false, true); return; }
     if (window.RWPlayer && window.RWPlayer.next()) return;
-    if (cur < N) show(cur + 1);
+    if (cur !== lastPage) show(adjacent(cur, 1));
   }
   function prev() {
     if (lyricsPage) { show(421); return; }
     if (lyrics && cur === 422) { show(421, false, true); return; }
     if (window.RWPlayer && window.RWPlayer.prev()) return;
-    if (cur > 1) show(cur - 1);
+    if (cur > 1) show(adjacent(cur, -1));
   }
   function shortNote(n) { return n ? ' · ' + n.replace('（翻到了别的页面）', '') : ''; }
   function goBack() {
     var b = backTo, from = cur, note = show(b);
-    toast('已回到第 ' + b + ' 页' + shortNote(note) + (Math.abs(b - from) > 1 ? ' · 再按 Backspace 回到第 ' + from + ' 页' : ''), 5000);
+    toast('已回到第 ' + pageCode(b) + ' 页' + shortNote(note) + (distance(b, from) > 1 ? ' · 再按 Backspace 回到第 ' + pageCode(from) + ' 页' : ''), 5000);
   }
   function farJump(i) {   // Home / End sit next to PageUp / PageDown: say how to undo a slip
     var from = cur, note = show(i);
-    if (Math.abs(i - from) > 1) toast('已到第 ' + i + ' 页' + shortNote(note) + ' · 按 Backspace 回到第 ' + from + ' 页', 5000);
+    if (distance(i, from) > 1) toast('已到第 ' + pageCode(i) + ' 页' + shortNote(note) + ' · 按 Backspace 回到第 ' + pageCode(from) + ' 页', 5000);
   }
 
   /* ---------- audio ---------- */
@@ -358,14 +397,14 @@
     });
   }
   function fillLesson(k) {
-    var box = lesBoxes[k], l = L[k];
+    var box = lesBoxes[k];
     if (box.firstChild) return;
-    for (var i = l.start; i <= l.end; i++) box.appendChild(pageItem(i));
+    lessonPages[k].forEach(function (p) { box.appendChild(pageItem(p)); });
   }
   function pageItem(i) {
     var s = S[i - 1], b = el('button', 'pg' + (s.t.indexOf('听力文本复盘') === 0 ? ' rv' : ''));
     b.setAttribute('data-p', i);
-    b.appendChild(el('span', 'n', i));
+    b.appendChild(el('span', 'n', pageCode(i)));
     b.appendChild(el('span', 't', s.t));
     if (s.a && !s.a.cont) b.appendChild(el('span', 'a', '♪ ' + pad3(s.a.rec)));
     b.onclick = function () { go(i); closeSide(); };
@@ -423,22 +462,24 @@
     if (!hay) hay = S.map(function (s, i) {
       var r = recAt(i + 1);
       return {
-        meta: norm('第' + (i + 1) + '页｜' + lessonName(L[s.l]) + '｜' + s.t + (r ? '｜录音' + pad3(r) + '｜录音' + r : '')),
+        meta: norm('第' + pageCode(i + 1) + '页｜' + (s.bookPage ? sourceLabel(s) + '｜' : '') + lessonName(L[s.l]) + '｜' + s.t + (r ? '｜录音' + pad3(r) + '｜录音' + r : '')),
         body: norm(s.x)
       };
     });
     searchList.innerHTML = ''; sideList.hidden = true; searchList.hidden = false;
     var first = [], rest = [], i, at;
-    for (i = 0; i < N; i++) {
-      if (hay[i].meta.indexOf(q) >= 0) first.push([i + 1, hay[i].body.indexOf(q)]);
-      else if ((at = hay[i].body.indexOf(q)) >= 0) rest.push([i + 1, at]);
-    }
+    order.forEach(function (p) {
+      var item = hay[p - 1];
+      if (item.meta.indexOf(q) >= 0) first.push([p, item.body.indexOf(q)]);
+      else if ((at = item.body.indexOf(q)) >= 0) rest.push([p, at]);
+    });
     // the lesson being taught comes first, so a broad word still reaches its pages under the cap
     var cl = S[cur - 1].l, mine = [], other = [];
     first.concat(rest).forEach(function (h) { (S[h[0] - 1].l === cl ? mine : other).push(h); });
     var all = mine.concat(other), shown = Math.min(all.length, 80);
-    if (/^\d+$/.test(q) && +q >= 1 && +q <= N) {   // a bare number: that page comes first
-      all = all.filter(function (h) { return h[0] !== +q; }); all.unshift([+q, hay[+q - 1].body.indexOf(q)]);
+    var exact = pageId(q);
+    if (exact) {
+      all = all.filter(function (h) { return h[0] !== exact; }); all.unshift([exact, hay[exact - 1].body.indexOf(q)]);
       shown = Math.min(all.length, 80);
     }
     for (i = 0; i < shown; i++) searchList.appendChild(hitItem(all[i][0], hay[all[i][0] - 1].body, all[i][1], q.length));
@@ -447,7 +488,7 @@
   }
   function hitItem(p, text, at, len) {
     var s = S[p - 1], b = el('button', 'hit'), h1 = el('div', 'h1'), h2 = el('div', 'h2');
-    h1.appendChild(el('i', null, p));
+    h1.appendChild(el('i', null, pageCode(p)));
     h1.appendChild(document.createTextNode(lessonName(L[s.l]) + ' · ' + s.t + (s.a ? ' · 录音 ' + pad3(s.a.rec) : '')));
     if (at < 0) h2.textContent = text.slice(0, 56) + (text.length > 56 ? '…' : '');
     else {
@@ -473,21 +514,19 @@
     });
   }
   function fillGrid(k) {
-    var l = L[k], tabs = gridTabs.children, i;
+    var tabs = gridTabs.children, i;
     for (i = 0; i < tabs.length; i++) tabs[i].className = 'tab' + (i === k ? ' on' : '');
     gridBody.innerHTML = '';
     var me = null;
-    for (i = l.start; i <= l.end; i++) {
-      (function (p) {
+    lessonPages[k].forEach(function (p) {
         var b = el('button', 'th' + (p === cur ? ' cur' : '')), im = document.createElement('img');
         im.setAttribute('loading', 'lazy'); im.alt = ''; im.src = S[p - 1].thumbnail || 'thumbs/' + pad3(p) + '.webp';
-        var cap = el('div', 'cap'); cap.appendChild(el('i', null, p)); cap.appendChild(el('span', null, S[p - 1].t));
+        var cap = el('div', 'cap'); cap.appendChild(el('i', null, pageCode(p))); cap.appendChild(el('span', null, S[p - 1].t));
         b.appendChild(im); b.appendChild(cap);
         b.onclick = function () { go(p); closeGrid(); };
         gridBody.appendChild(b);
         if (p === cur) me = b;
-      })(i);
-    }
+    });
     gridBody.scrollTop = me ? Math.max(0, me.offsetTop - gridBody.offsetTop - 140) : 0;
   }
   function openGrid() { grid.hidden = false; $('btnGrid').className = 'btn on'; fillGrid(S[cur - 1].l); }
@@ -572,6 +611,16 @@
     digits += ch; digitsGone = 0;
     showDigits();
   }
+  // Capture a typed page suffix before D (pen), K (bookmark) and other single-key shortcuts.
+  document.addEventListener('keydown', function (e) {
+    if (!digits || e.ctrlKey || e.altKey || e.metaKey || e.isComposing ||
+        /^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName) || e.target.isContentEditable) return;
+    var key = keyOf(e).toUpperCase();
+    if (/^[A-Z]$/.test(key) && (codeIds[digits + key] || (lyrics && digits + key === '421A'))) {
+      e.preventDefault(); e.stopImmediatePropagation();
+      if (!e.repeat) { digits += key; showDigits(); }
+    }
+  }, true);
   function closeTop() {
     if (!$('help').hidden) { setHelp(false); return true; }
     if (!grid.hidden) { closeGrid(); return true; }
@@ -603,7 +652,7 @@
       else {
         if (k === 'Escape') {
           if (t === searchInput && searchInput.value) { searchInput.value = ''; doSearch(); }   // clear the word, keep the cursor in the box
-          else { t.blur(); if (t === searchInput) closeSide(); else t.value = cur; }
+          else { t.blur(); if (t === searchInput) closeSide(); else t.value = displayPage(); }
           e.preventDefault();
         }
         else if (k === 'Enter') {
@@ -665,7 +714,7 @@
       case 'ArrowLeft': case 'Left': case 'ArrowUp': case 'Up': case 'PageUp':
         if (panel) return; prev(); break;
       case 'Home': if (panel) return; farJump(1); break;
-      case 'End': if (panel) return; farJump(N); break;
+      case 'End': if (panel) return; farJump(lastPage); break;
       default: return;
     }
     e.preventDefault();
@@ -698,6 +747,7 @@
   $('helpClose').onclick = function () { setHelp(false); };
   $('help').addEventListener('click', function (e) { if (e.target === $('help')) setHelp(false); });
   blank.onclick = function () { setBlank(false); };
+  $('pageInput').setAttribute('inputmode', 'text');
   $('pageInput').addEventListener('focus', function () { this.select(); });
   $('pageInput').addEventListener('blur', function () { this.value = displayPage(); });
 
@@ -713,23 +763,27 @@
   stage.addEventListener('contextmenu', function (e) { e.preventDefault(); });
 
   window.addEventListener('hashchange', function () {
-    var m = /p=(\d+)/.exec(location.hash);
-    if (!m || +m[1] < 1 || +m[1] > N) return;
-    var useLyrics = !!lyrics && +m[1] === 421 && lyricsHash();
-    if (+m[1] !== cur || useLyrics !== lyricsPage) show(+m[1], false, useLyrics);
+    var id = hashPage();
+    if (!id) return;
+    var useLyrics = !!lyrics && id === 421 && lyricsHash();
+    if (id !== cur || useLyrics !== lyricsPage || location.hash !== '#p=' + pageCode(id) + (useLyrics ? '&view=lyrics' : '')) {
+      show(id, false, useLyrics);
+    }
   });
 
   window.HTDeck = {
+    pageCode: pageCode, pageId: pageId, adjacent: adjacent, sourceLabel: sourceLabel,
+    pageRank: function (id) { return rank[id]; },
     page: function () { return cur; }, displayPage: displayPage, go: go, layout: layout, wake: wake, next: next, prev: prev, toast: toast,
     closePanels: function () { closeSide(); closeGrid(); setHelp(false); setBlank(false); },
     toggleAudio: toggle, fullscreen: toggleFull, updateMedia: updateAudio
   };
   /* ---------- start ---------- */
-  $('pageTotal').textContent = N; $('sideCount').textContent = N;
+  $('pageTotal').textContent = lastPage; $('sideCount').textContent = N;
   buildSide(); buildTabs();
   showRate();
   layout();
-  var m0 = /p=(\d+)/.exec(location.hash), start = m0 ? +m0[1] : (store('page') | 0);
-  show(start >= 1 && start <= N ? start : 1, false, lyricsHash());
+  var start = hashPage() || pageId(store('page')) || 1;
+  show(start, false, lyricsHash());
   if (!store('seen')) { store('seen', 1); setTimeout(function () { toast('→ 下一动画 / 页 · K 讲到这里 · M 目录 · F 全屏', 6000); }, 600); }
 })();

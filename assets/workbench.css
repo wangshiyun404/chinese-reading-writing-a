@@ -58,3 +58,5 @@ body.fs.idle #countryStrip{opacity:1;pointer-events:auto}
   #animationBar:has(:is(#l09ClassroomLink, #l11ClassroomLink, #l14WritingLink):not([hidden])) { flex-wrap: wrap; flex-basis: auto; gap: 5px; }
   #animationBar:has(:is(#l09ClassroomLink, #l11ClassroomLink, #l14WritingLink):not([hidden])) .anim-buttons { flex-wrap: wrap; }
 }
+#bar .page input, #pageInput { width: 56px; }
+.pg .n, .th .cap i { flex-basis: 42px; min-width: 42px; }

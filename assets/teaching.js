@@ -17,6 +17,12 @@
   function today() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function dateText(d) { if (!d) return '日期待定'; var a = d.split('-'), dt = new Date(+a[0], +a[1] - 1, +a[2]); return a[0] + '/' + a[1] + '/' + a[2] + ' 周' + '日一二三四五六'[dt.getDay()]; }
   function validDate(d) { if (typeof d !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(d)) return false; var a = d.split('-'), n = new Date(+a[0], +a[1] - 1, +a[2]); return n.getFullYear() === +a[0] && n.getMonth() + 1 === +a[1] && n.getDate() === +a[2]; }
+  // rw-page-codes-v1
+  function readPage(value) { return value.trim() ? Deck.pageId(value) : null; }
+  function linkPage(page) {
+    var id = Deck.pageId(page), slide = window.DECK.slides[id - 1];
+    return Deck.pageCode(id) + '页' + (slide && slide.bookPage ? ' · ' + Deck.sourceLabel(slide) : '');
+  }
   function validPage(p) { return p === null || (typeof p === 'number' && p === Math.floor(p) && p >= 1 && p <= window.DECK.count); }
   function textOK(t, max) { return typeof t === 'string' && t.length <= max; }
   function fail() { throw new Error('备份格式或数据不符合本课程要求，未覆盖现有记录。'); }
@@ -35,7 +41,7 @@
     });
     Object.keys(x.overrides).forEach(function (id) {
       var o = x.overrides[id];
-      if (!o || !validDate(o.date) || !textOK(o.period, 60) || !textOK(o.time, 60) || !textOK(o.title, 180) || !o.title.trim() || !Array.isArray(o.content) || o.content.length > 40 || o.content.some(function (t) { return !textOK(t, 2000); }) || !validPage(o.startPage) || !validPage(o.endPage) || (o.startPage && o.endPage && o.startPage > o.endPage) || typeof o.resolved !== 'boolean') fail();
+      if (!o || !validDate(o.date) || !textOK(o.period, 60) || !textOK(o.time, 60) || !textOK(o.title, 180) || !o.title.trim() || !Array.isArray(o.content) || o.content.length > 40 || o.content.some(function (t) { return !textOK(t, 2000); }) || !validPage(o.startPage) || !validPage(o.endPage) || (o.startPage && o.endPage && Deck.pageRank(o.startPage) > Deck.pageRank(o.endPage)) || typeof o.resolved !== 'boolean') fail();
       out.overrides[id] = { date:o.date, period:o.period, time:o.time, title:o.title, content:o.content.slice(), startPage:o.startPage, endPage:o.endPage, resolved:o.resolved };
     });
     if (x.bookmark !== null) {
@@ -88,15 +94,15 @@
   function ordered() { return sessions.map(function (s) { return session(s.id); }).sort(function (a,b) { return a.date.localeCompare(b.date) || a.number - b.number; }); }
   function recommended() { var list = ordered(), d = today(); return list.filter(function (s) { return s.date >= d; })[0] || list[list.length - 1]; }
   function nextUnfinished(id) { var list = ordered(), at = list.map(function (s) { return s.id; }).indexOf(id); return list.slice(at + 1).filter(function (s) { return record(s.id).status !== 'complete'; })[0]; }
-  function description(p) { var s = window.DECK.slides[p - 1]; var l=window.DECK.lessons[s.l]; return (l.n?'第'+l.n+'课':l.title)+' · 原PPT第 '+s.sourcePage+' 页 · '+s.t; }
+  function description(p) { var s = window.DECK.slides[p - 1]; var l=window.DECK.lessons[s.l]; return (l.n?'第'+l.n+'课':l.title)+' · 第 '+Deck.pageCode(p)+' 页 · '+Deck.sourceLabel(s)+' · '+s.t; }
   function resume() { if (!state.bookmark) return; closePanel(); Deck.go(state.bookmark.page); if(window.RWPlayer)window.RWPlayer.restoreStep(state.bookmark.step||0); toast('已回到上次标记：' + description(state.bookmark.page)); }
   function quickMark() {
     var previous = state.bookmark ? clone(state.bookmark) : null, p = Deck.page();
     if (!change(function (d) { d.bookmark = {sessionId:null, page:p, step:window.RWPlayer?window.RWPlayer.position().step:0, savedAt:new Date().toISOString()}; }, '记住授课页')) return;
-    toast(storageOK ? '已记住第 ' + p + ' 页，下次点“继续上次”。' : '已临时记住第 ' + p + ' 页；关闭前请导出记录。');
+    toast(storageOK ? '已记住第 ' + Deck.pageCode(p) + ' 页，下次点“继续上次”。' : '已临时记住第 ' + Deck.pageCode(p) + ' 页；关闭前请导出记录。');
     var undoMark = button('撤销','ht-toast-undo',function () {
       change(function (d) { d.bookmark = previous; }, '撤销记页');
-      toast(previous ? '已恢复上次标记：第 ' + previous.page + ' 页。' : '已撤销这次标记。');
+      toast(previous ? '已恢复上次标记：第 ' + Deck.pageCode(previous.page) + ' 页。' : '已撤销这次标记。');
     },'htUndoMark'); $('htToast').appendChild(undoMark);
     clearTimeout(toastTimer); toastTimer = setTimeout(function () { $('htToast').hidden = true; }, 8000);
   }
@@ -170,12 +176,12 @@
   function scrollSelected() { var item=list.querySelector('[data-session="'+selected+'"]'); if (item) item.scrollIntoView({block:'nearest',inline:'nearest'}); }
   function renderToolbar() {
     $('htCompletion').hidden=true;
-    $('htContext').textContent=state.bookmark ? '已记住第 '+state.bookmark.page+' 页 · '+window.DECK.slides[state.bookmark.page-1].t : '讲完点“讲到这里”，就能记住进度';
+    $('htContext').textContent=state.bookmark ? '已记住第 '+Deck.pageCode(state.bookmark.page)+' 页 · '+window.DECK.slides[state.bookmark.page-1].t : '讲完点“讲到这里”，就能记住进度';
     $('htContext').title=state.bookmark ? description(state.bookmark.page) : '无需选择课次，直接记住当前页';
     $('htResume').disabled=!state.bookmark;
-    $('htResume').textContent=state.bookmark?'继续上次 · '+state.bookmark.page+'页':'继续上次';
+    $('htResume').textContent=state.bookmark?'继续上次 · '+Deck.pageCode(state.bookmark.page)+'页':'继续上次';
     $('htResume').title=state.bookmark?'返回上次标记：'+description(state.bookmark.page):'尚未标记授课位置';
-    $('htQuickMark').title='记住当前第 '+Deck.page()+' 页（K）';
+    $('htQuickMark').title='记住当前第 '+Deck.pageCode(Deck.page())+' 页（K）';
   }
   function scrollAgenda() {
     var row=agendaList.querySelector('[data-agenda="'+recommended().id+'"]');
@@ -204,7 +210,7 @@
       var det=el('details','ht-agenda-detail');det.setAttribute('data-detail',s.id);det.open=!!expanded[s.id];det.appendChild(el('summary',null,'教学内容'));
       if((s.flags||[]).length&&!s.resolved)det.appendChild(el('div','ht-alert',alertText(s)));
       var ul=el('ul','ht-content');(s.content||[]).forEach(function(t){ul.appendChild(el('li',null,t));});det.appendChild(ul);
-      var links=el('div','ht-links');(s.links||[]).forEach(function(l){if(l.page&&validPage(l.page))links.appendChild(button(l.label+' · '+l.page+'页','ht-link',function(){closePanel();Deck.go(l.page);}));});det.appendChild(links);
+      var links=el('div','ht-links');(s.links||[]).forEach(function(l){if(Deck.pageId(l.page))links.appendChild(button(l.label+' · '+linkPage(l.page),'ht-link',function(){closePanel();Deck.go(l.page);}));});det.appendChild(links);
       if(r.note)det.appendChild(el('p','ht-agenda-note','备注：'+r.note));
       det.appendChild(button('备注 / 调整安排','ht-subtle',function(){selected=s.id;openPanel('progress',$('htOpenProgress'));},'htEdit-'+s.id));row.appendChild(det);agendaList.appendChild(row);
     });agendaList.scrollTop=oldScroll;
@@ -244,21 +250,21 @@
     if(s.sourceContent && pending(s)) {
       var originalBox=el('details','ht-form');originalBox.appendChild(el('summary',null,'查看原时段内容（待重新安排）'));
       originalBox.appendChild(el('strong',null,s.sourceTitle||'原计划内容'));var originalList=el('ul','ht-content');s.sourceContent.forEach(function(t){originalList.appendChild(el('li',null,t));});originalBox.appendChild(originalList);
-      var originalLinks=el('div','ht-links');(s.sourceLinks||[]).forEach(function(l){originalLinks.appendChild(button('p.'+l.page+' '+l.label,'ht-link',function(){closePanel();Deck.go(l.page);}));});originalBox.appendChild(originalLinks);detail.appendChild(originalBox);
+      var originalLinks=el('div','ht-links');(s.sourceLinks||[]).forEach(function(l){originalLinks.appendChild(button(linkPage(l.page)+' · '+l.label,'ht-link',function(){closePanel();Deck.go(l.page);}));});originalBox.appendChild(originalLinks);detail.appendChild(originalBox);
     }
     detail.appendChild(el('h3',null,'对应课件与教学入口'));
     detail.appendChild(el('p','ht-muted',s.mappingNote||'以下为课件内容对应建议，可按实际教学顺序选择页面。'));
     var links=el('div','ht-links');
-    (s.links||[]).forEach(function(l){if(!validPage(l.page)||l.page===null)return;var b=button('p.'+l.page+' '+l.label,'ht-link',function(){closePanel();Deck.go(l.page);});links.appendChild(b);});detail.appendChild(links);
+    (s.links||[]).forEach(function(l){if(!Deck.pageId(l.page))return;var b=button(linkPage(l.page)+' · '+l.label,'ht-link',function(){closePanel();Deck.go(l.page);});links.appendChild(b);});detail.appendChild(links);
     if(!s.startPage)detail.appendChild(el('p','ht-muted','本次没有专门的完整课件页；上方如有链接，仅供复习或参考。'));
     var form=el('div','ht-form'); form.appendChild(el('h3',null,'本次实际记录'));
     var fs=el('div','ht-fields'), statusWrap=el('div'), sl=el('label',null,'完成状态');sl.htmlFor='htStatus';statusWrap.appendChild(sl);
     var status=el('select');status.id='htStatus';Object.keys(statusNames).forEach(function(k){var o=el('option',null,statusNames[k]);o.value=k;status.appendChild(o);});status.value=r.status;statusWrap.appendChild(status);fs.appendChild(statusWrap);
-    var actual=field('实际授课日期','htActualDate','date',r.actualDate,fs), page=field('停止页（可留空）','htRecordPage','number',r.page,fs);page.min=1;page.max=window.DECK.count;form.appendChild(fs);
+    var actual=field('实际授课日期','htActualDate','date',r.actualDate,fs), page=field('停止页（可留空）','htRecordPage','text',Deck.pageCode(r.page),fs);form.appendChild(fs);
     var lab=el('label','ht-note-label','授课备注');lab.htmlFor='htNote';form.appendChild(lab);var note=el('textarea');note.id='htNote';note.maxLength=4000;note.placeholder='例如：汉字书写练习未完成，下次从这里继续。';note.value=r.note;form.appendChild(note);
     var fr=el('div','ht-row');
     fr.appendChild(button('保存修改','ht-primary',function(){
-      var p=page.value===''?null:Number(page.value);if(!validPage(p)||!(actual.value===''||validDate(actual.value))){toast('请填写有效日期及 1–'+window.DECK.count+' 的整数页码。');return;}
+      var p=readPage(page.value);if(!validPage(p)||!(actual.value===''||validDate(actual.value))){toast('请填写有效日期及课件页码，如 492 或 492A。');return;}
       change(function(d){var stamp=new Date().toISOString();d.records[s.id]={status:status.value,page:p,actualDate:actual.value,note:note.value,updatedAt:stamp};},'编辑授课记录');toast(storageOK?'授课记录已保存。':'已暂存，请导出备份。');
     },'htSaveRecord'));
     form.appendChild(fr);form.appendChild(el('p','ht-muted','这里的修改不影响顶部“继续上次”记住的位置。'));
@@ -267,11 +273,11 @@
     var plan=el('div','ht-form'), disclosure=el('details'); disclosure.appendChild(el('summary',null,'调整本次计划（日期、节次、内容）'));
     var sf=el('div','ht-fields'); var planDate=field('计划日期','htPlanDate','date',s.date,sf), planPeriod=field('节次','htPlanPeriod','text',s.period,sf), planTime=field('时间','htPlanTime','text',s.time,sf);disclosure.appendChild(sf);
     var title=field('本次标题','htPlanTitle','text',s.title,disclosure);title.maxLength=180;var planContent=field('教学内容（每行一项）','htPlanContent','textarea',(s.content||[]).join('\n'),disclosure);
-    var ranges=el('div','ht-fields');var start=field('建议起始页','htPlanStart','number',s.startPage,ranges),end=field('参考结束页','htPlanEnd','number',s.endPage,ranges);disclosure.appendChild(ranges);
+    var ranges=el('div','ht-fields');var start=field('建议起始页','htPlanStart','text',Deck.pageCode(s.startPage),ranges),end=field('参考结束页','htPlanEnd','text',Deck.pageCode(s.endPage),ranges);disclosure.appendChild(ranges);
     var resolved=el('label');resolved.style.margin='12px 0';var cb=el('input');cb.type='checkbox';cb.id='htPlanResolved';cb.style.width='auto';cb.checked=!!s.resolved;resolved.appendChild(cb);resolved.appendChild(document.createTextNode(' 已核实此时段安排，取消“待调整”提示'));disclosure.appendChild(resolved);
     disclosure.appendChild(button('保存计划调整','',function(){
-      var st=start.value===''?null:Number(start.value),en=end.value===''?null:Number(end.value);
-      if(!validDate(planDate.value)||!title.value.trim()||!validPage(st)||!validPage(en)||(st&&en&&st>en)){toast('请检查日期、标题和页码范围。');return;}
+      var st=readPage(start.value),en=readPage(end.value);
+      if(!validDate(planDate.value)||!title.value.trim()||!validPage(st)||!validPage(en)||(st&&en&&Deck.pageRank(st)>Deck.pageRank(en))){toast('请检查日期、标题和页码范围。');return;}
       if(change(function(d){d.overrides[s.id]={date:planDate.value,period:planPeriod.value,time:planTime.value,title:title.value.trim(),content:planContent.value.split('\n').filter(function(t){return t.trim();}),startPage:st,endPage:en,resolved:cb.checked};},'调整教学计划'))toast('本次计划已调整，其他课次保持各自日期。');
     },'htSavePlan'));
     var original=sessions[ids.indexOf(s.id)];disclosure.appendChild(el('p','ht-muted','资料中的原安排：'+dateText(original.date)+' · '+(original.sourceTitle||original.title)+'。调整仅保存于增强版，可撤销；后续课次不会自动顺延。'));
@@ -300,7 +306,7 @@
     basis.appendChild(el('h2',null,'资料核对与安排说明'));
     var ul=el('ul');(C.notices||[]).forEach(function(t){ul.appendChild(el('li',null,t));});basis.appendChild(ul);
     var br=el('ul');(C.breaks||[]).forEach(function(b){br.appendChild(el('li',null,dateText(b.date)+'：'+b.reason));});basis.appendChild(br);
-    basis.appendChild(el('p','ht-muted','依据：工作文件夹内教学大纲及学生名单 PDF、本课17份PPT及527页网页课件。页面对应为内容核对后的教学入口建议，并非大纲预先规定的逐页授课顺序。'));
+    basis.appendChild(el('p','ht-muted','依据：工作文件夹内教学大纲及学生名单 PDF、本课17份PPT及'+window.DECK.count+'页网页课件。页面对应为内容核对后的教学入口建议，并非大纲预先规定的逐页授课顺序。'));
     infoBody.appendChild(basis);
   }
   upload.onchange=function(){var f=this.files[0];if(!f)return;pendingImport=null;if(f.size>2000000){toast('文件过大，请选择本课导出的 JSON 备份。');return;}var reader=new FileReader();reader.onload=function(){try{pendingImport=unpack(JSON.parse(reader.result));renderInfo();toast('备份校验通过，请核对摘要并确认恢复。');}catch(e){pendingImport=null;renderInfo();toast(e.message||'备份无法读取，未覆盖现有记录。');}};reader.onerror=function(){toast('读取失败，未修改当前记录。');};reader.readAsText(f);};

@@ -697,6 +697,128 @@
     </anim:seq>
    </anim:par>
   </defs>
+  <defs ooo:slide="id24" id="id24-animations" class="Animations">
+   <anim:par smil:dur="indefinite" smil:restart="never" presentation:node-type="timing-root">
+    <anim:seq smil:dur="indefinite" presentation:node-type="main-sequence">
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-fade-in">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="id239" smil:attributeName="visibility" smil:to="visible"/>
+        <anim:transitionFilter smil:begin="0s" smil:dur="0.2s" smil:targetElement="id239" smil:type="fade" smil:subtype="crossfade"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-fade-in">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="id240" smil:attributeName="visibility" smil:to="visible"/>
+        <anim:transitionFilter smil:begin="0s" smil:dur="0.2s" smil:targetElement="id240" smil:type="fade" smil:subtype="crossfade"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-fade-in">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="id241" smil:attributeName="visibility" smil:to="visible"/>
+        <anim:transitionFilter smil:begin="0s" smil:dur="0.2s" smil:targetElement="id241" smil:type="fade" smil:subtype="crossfade"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+    </anim:seq>
+   </anim:par>
+  </defs>
+  <defs ooo:slide="id25" id="id25-animations" class="Animations">
+   <anim:par smil:dur="indefinite" smil:restart="never" presentation:node-type="timing-root">
+    <anim:seq smil:dur="indefinite" presentation:node-type="main-sequence">
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-fade-in">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="id242" smil:attributeName="visibility" smil:to="visible"/>
+        <anim:transitionFilter smil:begin="0s" smil:dur="0.2s" smil:targetElement="id242" smil:type="fade" smil:subtype="crossfade"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-fade-in">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="id243" smil:attributeName="visibility" smil:to="visible"/>
+        <anim:transitionFilter smil:begin="0s" smil:dur="0.2s" smil:targetElement="id243" smil:type="fade" smil:subtype="crossfade"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-fade-in">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="id244" smil:attributeName="visibility" smil:to="visible"/>
+        <anim:transitionFilter smil:begin="0s" smil:dur="0.2s" smil:targetElement="id244" smil:type="fade" smil:subtype="crossfade"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-fade-in">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="id245" smil:attributeName="visibility" smil:to="visible"/>
+        <anim:transitionFilter smil:begin="0s" smil:dur="0.2s" smil:targetElement="id245" smil:type="fade" smil:subtype="crossfade"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+    </anim:seq>
+   </anim:par>
+  </defs>
+  <defs ooo:slide="id26" id="id26-animations" class="Animations">
+   <anim:par smil:dur="indefinite" smil:restart="never" presentation:node-type="timing-root">
+    <anim:seq smil:dur="indefinite" presentation:node-type="main-sequence">
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-fade-in">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="id246" smil:attributeName="visibility" smil:to="visible"/>
+        <anim:transitionFilter smil:begin="0s" smil:dur="0.2s" smil:targetElement="id246" smil:type="fade" smil:subtype="crossfade"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-fade-in">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="id247" smil:attributeName="visibility" smil:to="visible"/>
+        <anim:transitionFilter smil:begin="0s" smil:dur="0.2s" smil:targetElement="id247" smil:type="fade" smil:subtype="crossfade"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-fade-in">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="id248" smil:attributeName="visibility" smil:to="visible"/>
+        <anim:transitionFilter smil:begin="0s" smil:dur="0.2s" smil:targetElement="id248" smil:type="fade" smil:subtype="crossfade"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-fade-in">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="id249" smil:attributeName="visibility" smil:to="visible"/>
+        <anim:transitionFilter smil:begin="0s" smil:dur="0.2s" smil:targetElement="id249" smil:type="fade" smil:subtype="crossfade"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-fade-in">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="id250" smil:attributeName="visibility" smil:to="visible"/>
+        <anim:transitionFilter smil:begin="0s" smil:dur="0.2s" smil:targetElement="id250" smil:type="fade" smil:subtype="crossfade"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+     <anim:par smil:begin="next" smil:fill="hold">
+      <anim:par smil:begin="0s" smil:fill="hold">
+       <anim:par smil:begin="0s" smil:fill="hold" presentation:node-type="on-click" presentation:preset-class="entrance" presentation:preset-id="ooo-entrance-fade-in">
+        <anim:set smil:begin="0s" smil:dur="0.001s" smil:fill="hold" smil:targetElement="id251" smil:attributeName="visibility" smil:to="visible"/>
+        <anim:transitionFilter smil:begin="0s" smil:dur="0.2s" smil:targetElement="id251" smil:type="fade" smil:subtype="crossfade"/>
+       </anim:par>
+      </anim:par>
+     </anim:par>
+    </anim:seq>
+   </anim:par>
+  </defs>
  </defs>
  <defs>
   <font id="EmbeddedFont_1" horiz-adv-x="2048">
@@ -1349,9 +1471,9 @@
   <g ooo:slide="id21" ooo:id-list="id97 id98 id99"/>
   <g ooo:slide="id22" ooo:id-list="id100 id101 id106 id104 id102 id103 id105 id226 id107"/>
   <g ooo:slide="id23" ooo:id-list="id227 id228 id229 id109 id108"/>
-  <g ooo:slide="id24" ooo:id-list="id230 id231 id232 id233 id234 id235"/>
-  <g ooo:slide="id25" ooo:id-list="id236 id237"/>
-  <g ooo:slide="id26" ooo:id-list="id238"/>
+  <g ooo:slide="id24" ooo:id-list="id230 id231 id232 id233 id234 id235 id239 id240 id241"/>
+  <g ooo:slide="id25" ooo:id-list="id236 id237 id242 id243 id244 id245"/>
+  <g ooo:slide="id26" ooo:id-list="id238 id246 id247 id248 id249 id250 id251"/>
  </defs>
  <defs class="EmbeddedBulletChars">
   <g id="bullet-char-template-57356" transform="scale(0.00048828125,-0.00048828125)">
@@ -3162,6 +3284,18 @@
       <g class="com.sun.star.drawing.CustomShape">
        <g id="id235"><rect class="BoundingBox" x="5100" y="13920" width="6500" height="884.0" fill="none" stroke="none"/><text x="5100" y="14600" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="680" fill="#111" stroke="none" textLength="6500" lengthAdjust="spacingAndGlyphs">jīn tiān xīng qī jǐ?</text></g>
       </g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id239" data-answer-slot="239">
+       <rect class="BoundingBox" x="15720" y="5960" width="3060" height="1230" fill="none" stroke="none"/>
+       <text x="17250" y="7000" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="1000" fill="#E52B21" stroke="none" text-anchor="middle">有时间</text>
+      </g></g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id240" data-answer-slot="240">
+       <rect class="BoundingBox" x="12330" y="8660" width="2040" height="1230" fill="none" stroke="none"/>
+       <text x="13350" y="9700" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="1000" fill="#E52B21" stroke="none" text-anchor="middle">怎么</text>
+      </g></g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id241" data-answer-slot="241">
+       <rect class="BoundingBox" x="9250" y="17060" width="5100" height="1230" fill="none" stroke="none"/>
+       <text x="11800" y="18100" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="1000" fill="#E52B21" stroke="none" text-anchor="middle" data-weekday="local">今天星期一</text>
+      </g></g>
      </g>
     </g>
    </g>
@@ -3170,18 +3304,12 @@
    <g id="container-id25">
     <g id="id25" class="Slide" clip-path="url(#presentation_clip_path)">
      <g ooo:name="page25" class="Page">
-      <g class="com.sun.star.drawing.CustomShape">
-       <g id="id236">
-        <rect class="BoundingBox" stroke="none" fill="none" x="1879" y="3970" width="30104" height="10382"/>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="3399" y="5901"><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="1265" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">eg:</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="3399" y="8611"><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="7912" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">我跟同学一起去</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="700" lengthAdjust="spacingAndGlyphs" textLength="2261" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">商店</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="5652" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">，我们想买</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="700" lengthAdjust="spacingAndGlyphs" textLength="2261" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">词典</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="4521" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">。我想买</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="700" lengthAdjust="spacingAndGlyphs" textLength="4521" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">英汉词典</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="1130" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">，</tspan></tspan><tspan class="TextPosition" x="2129" y="11321"><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="3391" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">他想买</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="700" lengthAdjust="spacingAndGlyphs" textLength="4521" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">电子词典</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="6782" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">，我们还想买</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="700" lengthAdjust="spacingAndGlyphs" textLength="2261" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">面包</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="1130" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">、</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="700" lengthAdjust="spacingAndGlyphs" textLength="2261" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">苹果</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="1130" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">和</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="700" lengthAdjust="spacingAndGlyphs" textLength="2261" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">香蕉</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="5652" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">。我不知道</tspan></tspan><tspan class="TextPosition" x="2129" y="14031"><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="13564" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">商店在哪儿，我同学知道。</tspan></tspan></tspan></text>
-       </g>
-      </g>
-      <g class="com.sun.star.drawing.CustomShape">
-       <g id="id237">
-        <rect class="BoundingBox" stroke="none" fill="none" x="805" y="692" width="29282" height="1450"/>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1055" y="1805"><tspan font-family="Times New Roman, serif" font-size="988px" font-weight="700" lengthAdjust="spacingAndGlyphs" textLength="2247" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Copy</tspan><tspan font-family="Times New Roman, serif" font-size="988px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="7395" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> the sentences and </tspan><tspan font-family="Times New Roman, serif" font-size="988px" font-weight="700" lengthAdjust="spacingAndGlyphs" textLength="11763" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">make sentences of your own</tspan><tspan font-family="Times New Roman, serif" font-size="988px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="6548" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> following them.</tspan></tspan></tspan></text>
-       </g>
-      </g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id236"><rect x="1402" y="265" width="30957" height="7647" fill="none" stroke="none" class="BoundingBox"/><text x="1588" y="1561" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="1058" font-weight="600" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >抄写句子，再仿写</text> <text x="1614" y="2566" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="569" font-weight="400" fill="#42695C" stroke="none" text-anchor="start" data-limit="32465" >Copy the sentences. Then change some words to write your own.</text> <text x="1640" y="4180" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="939" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >我跟同学一起去商店，我们想买词典。</text> <text x="1640" y="5583" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="939" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >我想买英汉词典，他想买电子词典，我们还想买面包、苹果和香蕉。</text> <text x="1640" y="6985" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="939" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >我不知道商店在哪儿，我同学知道。</text> <rect x="1640" y="7752" width="30480" height="32" fill="#C2D5CC" stroke="none" /></g></g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id237"><rect x="1455" y="7990" width="30957" height="10319" fill="none" stroke="none" class="BoundingBox"/><text x="1720" y="9287" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="714" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="2778" >1</text> <text x="3016" y="9287" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="820" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="12832" >我跟谁一起去哪儿？</text> <rect x="13362" y="9631" width="18627" height="32" fill="#C2D5CC" stroke="none" /> <text x="1720" y="11086" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="714" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="2778" >2</text> <text x="3016" y="11086" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="820" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="12832" >我想买什么？他呢？</text> <rect x="13362" y="11430" width="18627" height="32" fill="#C2D5CC" stroke="none" /> <text x="1720" y="12885" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="714" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="2778" >3</text> <text x="3016" y="12885" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="820" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="12832" >我们还想买什么？</text> <rect x="13362" y="13229" width="18627" height="32" fill="#C2D5CC" stroke="none" /> <text x="1720" y="14685" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="714" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="2778" >4</text> <text x="3016" y="14685" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="820" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="12832" >我遇到了什么问题？</text> <rect x="13362" y="15028" width="18627" height="32" fill="#C2D5CC" stroke="none" /> <rect x="1614" y="16113" width="30560" height="2011" fill="#EDF5F0" stroke="none" /> <rect x="1614" y="16113" width="132" height="2011" fill="#295E4D" stroke="none" /> <text x="2249" y="17410" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="714" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="5292" >换一换</text> <text x="5768" y="17410" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="767" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >把“商店”换成“书店”。你跟谁一起去？想买什么？</text></g></g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id242" data-answer-slot="242"><rect x="13415" y="8361" width="18653" height="1191" fill="none" stroke="none" class="BoundingBox"/><text x="13573" y="9287" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="833" font-weight="500" fill="#CB251D" stroke="none" text-anchor="start" data-limit="32465" >我跟同学一起去商店。</text></g></g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id243" data-answer-slot="243"><rect x="13415" y="10160" width="18653" height="1191" fill="none" stroke="none" class="BoundingBox"/><text x="13573" y="11086" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="833" font-weight="500" fill="#CB251D" stroke="none" text-anchor="start" data-limit="32465" >我想买英汉词典，他想买电子词典。</text></g></g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id244" data-answer-slot="244"><rect x="13415" y="11959" width="18653" height="1191" fill="none" stroke="none" class="BoundingBox"/><text x="13573" y="12885" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="833" font-weight="500" fill="#CB251D" stroke="none" text-anchor="start" data-limit="32465" >还想买面包、苹果和香蕉。</text></g></g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id245" data-answer-slot="245"><rect x="13415" y="13758" width="18653" height="1191" fill="none" stroke="none" class="BoundingBox"/><text x="13573" y="14685" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="833" font-weight="500" fill="#CB251D" stroke="none" text-anchor="start" data-limit="32465" >我不知道商店在哪儿，我同学知道。</text></g></g>
      </g>
     </g>
    </g>
@@ -3190,12 +3318,13 @@
    <g id="container-id26">
     <g id="id26" class="Slide" clip-path="url(#presentation_clip_path)">
      <g ooo:name="page26" class="Page">
-      <g class="Outline">
-       <g id="id238">
-        <rect class="BoundingBox" stroke="none" fill="none" x="4521" y="-497" width="13250" height="18438"/>
-        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="4803" y="2664"><tspan font-family="Arial, sans-serif" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="996" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">1.</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="8230" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">我喜欢写汉字。</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="4803" y="6404"><tspan font-family="Arial, sans-serif" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="996" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">2.</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="9413" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">这照片真有意思。</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="4803" y="10144"><tspan font-family="Arial, sans-serif" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="996" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">3.</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="9413" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">他没有汉语词典。</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="4803" y="13884"><tspan font-family="Arial, sans-serif" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="996" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">4.</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="9413" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">我很累但很快乐。</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="4803" y="17624"><tspan font-family="Arial, sans-serif" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="996" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">5.</tspan><tspan font-family="微软雅黑" font-size="1129px" font-weight="400" lengthAdjust="spacingAndGlyphs" textLength="8230" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">那是安全出口。</tspan></tspan></tspan></text>
-       </g>
-      </g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id238"><rect x="1429" y="529" width="30957" height="18071" fill="none" stroke="none" class="BoundingBox"/><text x="1588" y="1561" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="1058" font-weight="600" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >换词仿写，再连成一段话</text> <text x="1614" y="2566" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="569" font-weight="400" fill="#42695C" stroke="none" text-anchor="start" data-limit="32465" >Copy each sentence and change the words. Use two of your new sentences in a short paragraph.</text> <text x="1640" y="3969" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="661" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="32465" >例句</text> <text x="16775" y="3969" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="661" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="32465" >仿写</text> <text x="18415" y="3969" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="635" font-weight="400" fill="#42695C" stroke="none" text-anchor="start" data-limit="32465" >在书店</text> <rect x="1640" y="4445" width="30480" height="32" fill="#C2D5CC" stroke="none" /> <text x="1720" y="5689" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="714" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="2752" >1</text> <text x="3016" y="5689" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="14605" >我喜欢写汉字。</text> <text x="16775" y="5689" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >我喜欢</text> <rect x="19553" y="5953" width="3493" height="34" fill="#708A80" stroke="none" /> <text x="23204" y="5689" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >。</text> <text x="1720" y="7461" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="714" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="2752" >2</text> <text x="3016" y="7461" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="14605" >这照片真有意思。</text> <rect x="16934" y="7726" width="3493" height="34" fill="#708A80" stroke="none" /> <text x="20585" y="7461" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >真有意思。</text> <text x="1720" y="9234" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="714" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="2752" >3</text> <text x="3016" y="9234" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="14605" >他没有汉语词典。</text> <text x="16775" y="9234" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >他没有</text> <rect x="19553" y="9499" width="3493" height="34" fill="#708A80" stroke="none" /> <text x="23204" y="9234" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >。</text> <text x="1720" y="11007" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="714" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="2752" >4</text> <text x="3016" y="11007" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="14605" >我很累但很快乐。</text> <rect x="16934" y="11271" width="3056" height="34" fill="#708A80" stroke="none" /> <text x="20148" y="11007" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >很</text> <rect x="21180" y="11271" width="1310" height="34" fill="#708A80" stroke="none" /> <text x="22649" y="11007" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >，但很</text> <rect x="25427" y="11271" width="2270" height="34" fill="#708A80" stroke="none" /> <text x="27856" y="11007" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >。</text> <text x="1720" y="12780" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="714" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="2752" >5</text> <text x="3016" y="12780" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="14605" >那是安全出口。</text> <text x="16775" y="12780" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >那是</text> <rect x="18680" y="13044" width="5239" height="34" fill="#708A80" stroke="none" /> <text x="24077" y="12780" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >。</text> <rect x="1640" y="13653" width="30480" height="32" fill="#C2D5CC" stroke="none" /> <text x="1640" y="14870" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="688" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="4577" >写一写</text> <text x="5054" y="14870" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="741" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >用上页的“我跟……一起去……”，再选两句，写一段话。</text></g></g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id246" data-answer-slot="246"><rect x="16642" y="4789" width="15346" height="1138" fill="none" stroke="none" class="BoundingBox"/><text x="21299" y="5689" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="500" fill="#CB251D" stroke="none" text-anchor="middle" data-limit="23045" >看书</text></g></g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id247" data-answer-slot="247"><rect x="16642" y="6562" width="15346" height="1138" fill="none" stroke="none" class="BoundingBox"/><text x="18680" y="7461" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="500" fill="#CB251D" stroke="none" text-anchor="middle" data-limit="20426" >这本书</text></g></g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id248" data-answer-slot="248"><rect x="16642" y="8334" width="15346" height="1138" fill="none" stroke="none" class="BoundingBox"/><text x="21299" y="9234" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="500" fill="#CB251D" stroke="none" text-anchor="middle" data-limit="23045" >这本书</text></g></g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id249" data-answer-slot="249"><rect x="16642" y="10107" width="15346" height="1138" fill="none" stroke="none" class="BoundingBox"/><text x="18461" y="11007" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="500" fill="#CB251D" stroke="none" text-anchor="middle" data-limit="19989" >这本书</text> <text x="21835" y="11007" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="500" fill="#CB251D" stroke="none" text-anchor="middle" data-limit="22490" >厚</text> <text x="26562" y="11007" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="500" fill="#CB251D" stroke="none" text-anchor="middle" data-limit="27697" >好看</text></g></g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id250" data-answer-slot="250"><rect x="16642" y="11880" width="15346" height="1138" fill="none" stroke="none" class="BoundingBox"/><text x="21299" y="12780" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="873" font-weight="500" fill="#CB251D" stroke="none" text-anchor="middle" data-limit="23919" >书店的入口</text></g></g>
+      <g class="com.sun.star.drawing.CustomShape"><g id="id251" data-answer-slot="251"><rect x="1561" y="15293" width="30692" height="3149" fill="none" stroke="none" class="BoundingBox"/><rect x="1640" y="15372" width="30507" height="2990" fill="#EDF5F0" stroke="none" /> <rect x="1640" y="15372" width="132" height="2990" fill="#295E4D" stroke="none" /> <text x="2328" y="16642" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="635" font-weight="600" fill="#295E4D" stroke="none" text-anchor="start" data-limit="32465" >示例</text> <text x="5054" y="16616" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="794" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >我喜欢看书。星期天，我跟同学一起去书店。</text> <text x="5054" y="17860" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="794" font-weight="400" fill="#151A17" stroke="none" text-anchor="start" data-limit="32465" >我买了一本故事书。这本书真有意思。</text></g></g>
      </g>
     </g>
    </g>
@@ -19811,9 +19940,15 @@ return ( nCurTime - this.nStartTime );
 <script type="text/javascript">(function(){
 'use strict';var lesson='R01',initialized=false,lastState='',restoring=false;
 function post(type,payload){window.parent.postMessage(Object.assign({type:type,lesson:lesson},payload||{}),'*');}
-function state(){if(!initialized||typeof nCurSlide!=='number')return;var s={page:nCurSlide+1,step:aSlideShow.nCurrentEffect||0,total:aSlideShow.aNextEffectEventArray?aSlideShow.aNextEffectEventArray.size():0,playing:aSlideShow.isAnyEffectPlaying()};var key=JSON.stringify(s);if(key!==lastState){lastState=key;post('rw:state',s);}}
+function state(){if(!initialized||typeof nCurSlide!=='number')return;
+if(nCurSlide===23){
+ var node=document.querySelector('#id241 text[data-weekday]');
+ var answer='今天星期'+'天一二三四五六'.charAt(new Date().getDay());
+ if(node &amp;&amp; node.textContent!==answer)node.textContent=answer;
+}
+var s={page:nCurSlide+1,step:aSlideShow.nCurrentEffect||0,total:aSlideShow.aNextEffectEventArray?aSlideShow.aNextEffectEventArray.size():0,playing:aSlideShow.isAnyEffectPlaying()};var key=JSON.stringify(s);if(key!==lastState){lastState=key;post('rw:state',s);}}
 function initBridge(){if(initialized)return;if(typeof aSlideShow==='undefined'||!aSlideShow||typeof theMetaDoc==='undefined'||!theMetaDoc||typeof nCurSlide!=='number'){setTimeout(initBridge,60);return;}initialized=true;var display=aSlideShow.displaySlide;aSlideShow.displaySlide=function(n,skip){if(n&lt;0||n&gt;=theMetaDoc.nNumberOfSlides){post('rw:boundary',{direction:n&lt;0?-1:1});return;}var r=display.apply(this,arguments);lastState='';setTimeout(state,30);return r;};post('rw:ready',{count:theMetaDoc.nNumberOfSlides});setInterval(state,120);setTimeout(state,10);}
-window.addEventListener('message',function(e){var d=e.data;if(e.source!==window.parent||!d||d.type!=='rw:command'||d.lesson!==lesson||!initialized)return;try{switch(d.command){case 'goto':aSlideShow.displaySlide(d.page-1,true);break;case 'next':dispatchEffects(1);break;case 'prev':aSlideShow.rewindEffect();break;case 'replay':aSlideShow.displaySlide(nCurSlide,true);break;case 'all':aSlideShow.skipAllEffects();break;case 'restore':aSlideShow.displaySlide(nCurSlide,true);var count=Math.min(Math.max(0,d.step|0),aSlideShow.aNextEffectEventArray?aSlideShow.aNextEffectEventArray.size():0);if(aSlideShow.isAnyEffectPlaying())aSlideShow.skipAllPlayingEffects();for(var i=0;i&lt;count;i++){aSlideShow.skipPlayingOrNextEffect();if(aSlideShow.isAnyEffectPlaying())aSlideShow.skipAllPlayingEffects();}break;}lastState='';setTimeout(state,35);}catch(err){post('rw:error',{message:String(err.message||err),page:nCurSlide+1});}});
+window.addEventListener('message',function(e){var d=e.data;if(e.source!==window.parent||!d||d.type!=='rw:command'||d.lesson!==lesson||!initialized)return;try{switch(d.command){case 'goto':aSlideShow.displaySlide(d.page-1,true);break;case 'next':dispatchEffects(1);break;case 'prev':aSlideShow.rewindEffect();break;case 'replay':aSlideShow.displaySlide(nCurSlide,true);break;case 'all':aSlideShow.skipAllEffects();break;case 'restore':aSlideShow.displaySlide(nCurSlide,true);var count=Math.max(0,d.step|0);if(aSlideShow.isAnyEffectPlaying())aSlideShow.skipAllPlayingEffects();for(var i=0;i&lt;count &amp;&amp; aSlideShow.aNextEffectEventArray &amp;&amp; i&lt;aSlideShow.aNextEffectEventArray.size();i++){aSlideShow.skipPlayingOrNextEffect();if(aSlideShow.isAnyEffectPlaying())aSlideShow.skipAllPlayingEffects();}break;}lastState='';setTimeout(state,35);}catch(err){post('rw:error',{message:String(err.message||err),page:nCurSlide+1});}});
 document.addEventListener('keydown',function(e){if(e.target&amp;&amp;/^(INPUT|TEXTAREA|VIDEO|AUDIO)$/.test(e.target.tagName))return;e.preventDefault();e.stopImmediatePropagation();post('rw:key',{key:e.key,code:e.code,ctrlKey:e.ctrlKey,metaKey:e.metaKey,altKey:e.altKey,shiftKey:e.shiftKey});},true);
 document.addEventListener('mousemove',function(){post('rw:wake');});document.addEventListener('pointerdown',function(){post('rw:wake');});
 var tx=0,ty=0,tt=0;document.addEventListener('touchstart',function(e){if(e.touches.length===1){tx=e.touches[0].clientX;ty=e.touches[0].clientY;tt=Date.now();}},{passive:true});document.addEventListener('touchend',function(e){if(!tt||!e.changedTouches.length)return;var dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Date.now()-tt&lt;700&amp;&amp;Math.abs(dx)&gt;60&amp;&amp;Math.abs(dx)&gt;Math.abs(dy)*1.6){e.preventDefault();e.stopImmediatePropagation();post('rw:key',{key:dx&lt;0?'ArrowRight':'ArrowLeft'});}tt=0;},true);
